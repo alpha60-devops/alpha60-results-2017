@@ -6,7 +6,7 @@
     "wikidata_id": "",
     "wikipedia_url": ""
   },
-  "coverage_sha256": "214d3d94af168c5638a662eb4a5492b2a8b8e80c8a5d458376a635e283be6c05",
+  "coverage_sha256": "6b0a673cc8f209fab36aa5b8c6cda62beb916788b5de20c6764ffab5935696d1",
   "generated_at": "2026-09-08T14:37:12.519798+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/screeners-data-lt-1080p.webp": "9345fe98ff4bd5ed5415bc217202f1cee5fabb370798394616d97a6f65d5f419",
     "docs/itemized/figures/screeners-downloads-by-day-day.svg": "1cdb4b313f408adfcbe5050c9c37f21bb61ffa4a0580f3534d51bbc021e10b21",
     "docs/itemized/figures/screeners-downloads-by-week-eoy-screeners-2017-2018-week.svg": "280b66be9ce8468eb32cb3afba0c957fb7d579f48eb16a76c43babf7933f9418",
-    "docs/itemized/screeners-sample-cache-audit.md": "b125ff304614b6c1e7dec2f5d4fb172b9959f613cd128f33980c01175c4e8e5a",
+    "docs/itemized/screeners-sample-cache-audit.md": "2ea3825a0cfdc958a8184beb1c8ce0556dd20ff859f38e887e7032c2227c8286",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

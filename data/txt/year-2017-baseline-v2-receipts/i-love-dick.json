@@ -6,7 +6,7 @@
     "wikidata_id": "Q33132201",
     "wikipedia_url": "https://en.wikipedia.org/wiki/I_Love_Dick_(TV_series)"
   },
-  "coverage_sha256": "3887c8038130db6fccc340aca6ec87a8ec0075dfb831b7d3a3e4440677b66102",
+  "coverage_sha256": "1d55a58a648879965a27443408423b7dcdbe880ab9934d9755f3296a9a942eef",
   "generated_at": "2026-09-09T01:53:58.934007+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/i-love-dick-data-lt-1080p.webp": "990e5af96fcade49e3da6929a0b08cc9c4f507170cb43204bfd7fc9dba901330",
     "docs/itemized/figures/i-love-dick-downloads-by-day-day.svg": "1b3b96e43cea61a46858be0e379de9b902bffe52dbd7062290f827d49b7b2aa2",
     "docs/itemized/figures/i-love-dick-downloads-by-week-i-love-dick-week.svg": "16ccc0372728145f2fb6fdceccf938e78a2bf84e4a6ab6f2b44f0bef31605bbb",
-    "docs/itemized/i-love-dick-sample-cache-audit.md": "edfca00a054d4863e2e15849f4fff417d526dcc0744c4b5191e042fed15feb16",
+    "docs/itemized/i-love-dick-sample-cache-audit.md": "9152c98b40fe3dc4d49ee015c279605ebde488069e5ce73ecaec02229f82e8e6",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -6,7 +6,7 @@
     "wikidata_id": "Q232737",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Walking_Dead_(TV_series)"
   },
-  "coverage_sha256": "1da4301d5ff743004281329cfdb8163ca5903827d69ad9d9ba50fefba353ff5f",
+  "coverage_sha256": "00dd92706024c867e10db990993a3cecc236b9e7e079cb2fc88afd7f42e29265",
   "generated_at": "2026-09-09T02:00:32.425760+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/walking-dead-801-data-lt-1080p.webp": "9448665d2a51a9e3c8f464289a007ce0e43a6ed1cdaed90bb8b806f46c6f915b",
     "docs/itemized/figures/walking-dead-801-downloads-by-day-day.svg": "c87da406c742cdf5faee8fcc3b2ef38e5ec7403b39e75daf0ed62c2c44224330",
     "docs/itemized/figures/walking-dead-801-downloads-by-week-walking-dead-801-week.svg": "aed88a504b5a7a3eb59dec409e719bd84178a5377adceb0a94ec1d0d4ef7fca2",
-    "docs/itemized/walking-dead-801-sample-cache-audit.md": "4d0b77c760d0d46bd95b91c6b383dba71f84a26a16c3469f0ffe39570f002722",
+    "docs/itemized/walking-dead-801-sample-cache-audit.md": "942a1ec8daa2f753b09c2c149778b53ca472a43f5f8bdcd0b17734d804b1f692",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

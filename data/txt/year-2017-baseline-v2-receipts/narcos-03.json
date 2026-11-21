@@ -6,7 +6,7 @@
     "wikidata_id": "Q20642206",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Narcos"
   },
-  "coverage_sha256": "112fd37ad6405736c23da8ccf9636263034f5c04d337133efa8d949581dd5fb8",
+  "coverage_sha256": "627eafae233cfbad3151a69b4add5eef22bc6f5c0e8c744f379e8f001e7fb5d0",
   "generated_at": "2026-09-08T14:56:31.888936+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/narcos-03-data-lt-1080p.webp": "5b11ba79bcf18d6783454bc9825c93b28c89e4d1e0beffd552f318dc7554d59b",
     "docs/itemized/figures/narcos-03-downloads-by-day-day.svg": "bbdb8534736442ac1a99d4cc21a42fa81e4724c33e912fb3bff3265baf6ad233",
     "docs/itemized/figures/narcos-03-downloads-by-week-narcos-03-week.svg": "3ada5b6fa1d31d35d8f05446e56fab0547b1c8185e781ac9473b5cad26ef489b",
-    "docs/itemized/narcos-03-sample-cache-audit.md": "6862599d672567e8923a9c9da15077072b2ca36d104cf5cfd8cea0b6da910d2e",
+    "docs/itemized/narcos-03-sample-cache-audit.md": "9cc9c8719f8de9d3da87103aba7dd6f6508031d3048dc48feb12975eaf339965",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

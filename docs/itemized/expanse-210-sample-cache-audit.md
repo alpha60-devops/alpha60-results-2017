@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-09T01:10:35Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/expanse-210.xz`
 - Hour directories: 126
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 125 (373 missing hours)
 - Missing days: 0

@@ -6,7 +6,7 @@
     "wikidata_id": "Q19798734",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Stranger_Things"
   },
-  "coverage_sha256": "f5700ab0ec2f62eec3d493dd4a0f86a183a580486d2c94a11f0d83f69f6fa18e",
+  "coverage_sha256": "e0d94bdb245b80b33579d4862da932768c892cb788b144614018040a0e2e6592",
   "generated_at": "2026-09-08T18:25:06.236698+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/stranger-things-02-data-lt-1080p.webp": "718766c12c85efa988f4d5b043cb03748f26b676bae2764ffd49b8ee4f43b26d",
     "docs/itemized/figures/stranger-things-02-downloads-by-day-day.svg": "6dce76e016d3b80101aa8592a33252c55a1cb0dbf8f0b9e4fbd5c49b49109f5e",
     "docs/itemized/figures/stranger-things-02-downloads-by-week-stranger-things-02-week.svg": "95f6a4d8069486245c868c0716ccf6a4ca4d5374991630286bb87530cbf239b5",
-    "docs/itemized/stranger-things-02-sample-cache-audit.md": "f3947499aff4f404d1b9e3086be3ff27ff4cc250e17810ef8c79a7d4741b0b96",
+    "docs/itemized/stranger-things-02-sample-cache-audit.md": "24c2def9077955f38fd3ee26d3ff920d10197795d73474a06e66b6602d414d7b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

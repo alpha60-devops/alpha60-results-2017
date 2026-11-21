@@ -6,7 +6,7 @@
     "wikidata_id": "Q498438",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Americans"
   },
-  "coverage_sha256": "a67114686864ae776c983ca50c3bd51cb54464e8882bada964bfb213c5f71c26",
+  "coverage_sha256": "14fcb967b5d66eb2a51e028fe614bc87359dc15d648ba10a5735c37075976346",
   "generated_at": "2026-09-09T01:48:27.741047+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "americans-513",
   "published_files": {
     "data/csv/bytes/americans-513-cumulative-detail.2017-btiha-itemized-by-bytes.csv": "aab1bec579e9d5ff1581f8943e8d88de7ea49cec24ea3920a22a73ffc826664c",
-    "docs/itemized/americans-513-sample-cache-audit.md": "2b80c7bec79fce6def32d119dfec8793d83567bc04bb5742436ccd2af4f06d87",
+    "docs/itemized/americans-513-sample-cache-audit.md": "efb45d283995bc8f53b7713d6c848bd480f3f94d8cd30131de1c2eb5425a8b04",
     "docs/itemized/figures/americans-513-carto-4k.webp": "404467d0adc30bbe38e9af1c6fd1b2bdc9d35338f073830fa028d65a739ad29c",
     "docs/itemized/figures/americans-513-carto.png": "42de452ac0132579c038ba684046f540f70b1e92094b5e183056ebcb7d8208f9",
     "docs/itemized/figures/americans-513-cumulative-detail-btiha-itemized-by-bytes.svg": "9af17901938c80acbe68a06714d9ae6c25632d12442ded9124d089406cf50a54",

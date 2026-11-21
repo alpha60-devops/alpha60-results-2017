@@ -6,7 +6,7 @@
     "wikidata_id": "Q18486021",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi"
   },
-  "coverage_sha256": "214d3d94af168c5638a662eb4a5492b2a8b8e80c8a5d458376a635e283be6c05",
+  "coverage_sha256": "6b0a673cc8f209fab36aa5b8c6cda62beb916788b5de20c6764ffab5935696d1",
   "generated_at": "2026-09-08T17:20:56.500747+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/star-wars-last-jedi-data-lt-1080p.webp": "0b65e17b5d4a71ff0bc8597d7503d8f85fd8a7ff60ecf148208be2e358d63ad9",
     "docs/itemized/figures/star-wars-last-jedi-downloads-by-day-day.svg": "e248acd55a845897a21151dfbed2f69c398d15040b3c6e3cfb105bb54820c041",
     "docs/itemized/figures/star-wars-last-jedi-downloads-by-week-star-wars-last-jedi-week.svg": "349c275ced93547fbc7fadf84a14fdb1dcd91da139b85333a60581d42a888113",
-    "docs/itemized/star-wars-last-jedi-sample-cache-audit.md": "28a94464da171fde8517a6ce5708c9df7cb2bcee8a565acbef41f29143a27b82",
+    "docs/itemized/star-wars-last-jedi-sample-cache-audit.md": "dc0291029f8930ce9102fa6507d89301d6a179734416fc606855d3a2e900829a",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

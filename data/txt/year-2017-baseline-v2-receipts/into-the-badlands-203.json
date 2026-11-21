@@ -6,7 +6,7 @@
     "wikidata_id": "Q19798711",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Into_the_Badlands_(TV_series)"
   },
-  "coverage_sha256": "8e574157a03223fbdf68894d1dcebafdbc24fb9aa8d69d6705379cbf50bffd6c",
+  "coverage_sha256": "86db561d5f75a0919fe31a0f6f793dd7b6f6936eb73fced0d6649581843b2461",
   "generated_at": "2026-09-09T02:06:33.977069+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/into-the-badlands-203-data-lt-1080p.webp": "7768c0f9f8efb64651ab72c39bbc1b194ceece9e2fb46944233c8c099b36689b",
     "docs/itemized/figures/into-the-badlands-203-downloads-by-day-day.svg": "2bfb9047317b5b182fca1ef3e219fd9addd41338687facb83bbc13b7ba30b69a",
     "docs/itemized/figures/into-the-badlands-203-downloads-by-week-into-the-badlands-203-week.svg": "bba498224319f227cf9ee35dd943e7eeccb9bb307b75a31024b1b5e9eb0bed96",
-    "docs/itemized/into-the-badlands-203-sample-cache-audit.md": "46d346df82f4be60f3e17a8aa277de0c1df0125e903ee70091c48b76417adb29",
+    "docs/itemized/into-the-badlands-203-sample-cache-audit.md": "5fed722ee6117d94f7ad6c7e2548696ad2b06fea2ab5f7f471e964947fed6637",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

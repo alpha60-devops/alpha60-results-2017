@@ -6,7 +6,7 @@
     "wikidata_id": "Q18389644",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)"
   },
-  "coverage_sha256": "63ed47637ec3134cb32fe89c31af3aac11bf3acbffac3e5789d7b07bba997109",
+  "coverage_sha256": "7521d3abfc7d93f10061984b03bfcf7dc2c1aa8b5c7cbc9cdf9a80c4d7f0e055",
   "generated_at": "2026-09-09T01:49:57.399477+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "expanse-213",
   "published_files": {
     "data/csv/bytes/expanse-213-cumulative-detail.2017-btiha-itemized-by-bytes.csv": "8fa97519e50a9391719ed1a30ae43650963f9718295d86de477844525236d7fe",
-    "docs/itemized/expanse-213-sample-cache-audit.md": "ad139fcafa43d99ae3e4e8deb4ad4b6729afc711920ac803388c370d5b8c26bd",
+    "docs/itemized/expanse-213-sample-cache-audit.md": "f2c62296a71e60f2fed5c11ba099d775411307346da95cd9dfc247e008e37e5e",
     "docs/itemized/figures/expanse-213-carto-4k.webp": "f1b530ec7592b697076f6ad53713b20537e8f4a6a94d5b2e4061e1d089596518",
     "docs/itemized/figures/expanse-213-carto.png": "908751b14085a3109d296ba02294101b48dbf0abc7dfb4bca1b1fd322261da41",
     "docs/itemized/figures/expanse-213-cumulative-detail-btiha-itemized-by-bytes.svg": "a3741c3456802eebe37b7a7c404e03cc5b3ba44db7629aff8059e3a37ce4b176",

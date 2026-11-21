@@ -6,7 +6,7 @@
     "wikidata_id": "Q17080059",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Sense8"
   },
-  "coverage_sha256": "69928334b774bb90de0ec0840978716c72356f59b61494566362d0bfcfcbc2fe",
+  "coverage_sha256": "389e4d7ca07bdaf1b2e7d513f9d1fe970e3ba2f1889508defe82015ec69b1245",
   "generated_at": "2026-09-08T14:39:00.147222+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/sense8-02.1-data-ge-1080p.webp": "1c8921a2c3696257db5421a67401ec169b244a9765ad1386be5cc30d9d0ab89e",
     "docs/itemized/figures/sense8-02.1-data-lt-1080p-4k.webp": "25045e3a158366e64469d0d32e88ca54e30a7adc2c8c257ee6df6f50eb04b8ce",
     "docs/itemized/figures/sense8-02.1-data-lt-1080p.webp": "9dc0f7ea15c19ef439b468acbe0433877f51003312fef986d39b7fbe9c069ee0",
-    "docs/itemized/sense8-02.1-sample-cache-audit.md": "5e96411d587f0c12853db3ce4aec5086d75c5420e55ae93e2742e4d8b518cff2",
+    "docs/itemized/sense8-02.1-sample-cache-audit.md": "c9f065c43070e30c457744bb30bebd9b237ce11afbef99965fb5861afa25e5d8",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

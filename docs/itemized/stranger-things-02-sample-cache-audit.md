@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-08T01:09:32Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/stranger-things-02.xz`
 - Hour directories: 1564
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (11 missing hours)
 - Missing days: 0

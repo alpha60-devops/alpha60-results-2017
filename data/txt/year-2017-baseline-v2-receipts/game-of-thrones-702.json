@@ -6,7 +6,7 @@
     "wikidata_id": "Q23572",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Game_of_Thrones"
   },
-  "coverage_sha256": "487ec10f839463cb15cf552edf391bfc66e76d4d71d8f592f9d7518f070b7dba",
+  "coverage_sha256": "f173c0b8d9f09e11dc9f3f490b283084b99cdb87f562d885135835849a6d954d",
   "generated_at": "2026-09-09T01:54:33.581749+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/game-of-thrones-702-data-lt-1080p.webp": "7128cbd9649ed92826bdfdd55483687f6dcefb7d21e3f5b455d8a9495311c006",
     "docs/itemized/figures/game-of-thrones-702-downloads-by-day-day.svg": "c7a252149f33b66f356b6a8f0f5cb764a42b81d95eb5f2dcf420725190eddea0",
     "docs/itemized/figures/game-of-thrones-702-downloads-by-week-game-of-thrones-702-week.svg": "2c81529dabc20a36ac4f8938ad74c276de41a25bf3232d087ce94482d3ec5ca1",
-    "docs/itemized/game-of-thrones-702-sample-cache-audit.md": "1a4d4b92a30259eef6cc58bf6b791c55dd23e336f1fb70f3666117ddb6c1691d",
+    "docs/itemized/game-of-thrones-702-sample-cache-audit.md": "14dc62bd64a61bc75a516a17596853576e8c5b3b13513234eb9014713a05b311",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

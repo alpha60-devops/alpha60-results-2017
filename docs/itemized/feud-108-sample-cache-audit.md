@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-09T01:10:35Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/feud-108.xz`
 - Hour directories: 100
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 99 (296 missing hours)
 - Missing days: 0

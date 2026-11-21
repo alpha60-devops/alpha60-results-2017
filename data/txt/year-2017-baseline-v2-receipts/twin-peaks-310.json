@@ -6,7 +6,7 @@
     "wikidata_id": "Q23971551",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Twin_Peaks"
   },
-  "coverage_sha256": "30c505d99a879007a00367d2bdbf7cbba38aa856b45ddf1f72c62366ce2f5972",
+  "coverage_sha256": "a98d9aef0de2f324720026b0a9a068962ea3c781cf4c60856c5e844ab90fd08a",
   "generated_at": "2026-09-09T02:07:05.852191+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/twin-peaks-310-data-lt-1080p.webp": "f59639b74f546c5159bc48f10b953b8ef7be586eeddb2af1bb27d21e46c7c016",
     "docs/itemized/figures/twin-peaks-310-downloads-by-day-day.svg": "12209e7d894bba7690a3ed25def771706631c743d59094ef76b750de9125c637",
     "docs/itemized/figures/twin-peaks-310-downloads-by-week-twin-peaks-310-week.svg": "a0ea9a11b5bff760b2dd30c813c0685d68e77b81eb1a4ad405c091ac6e660ff1",
-    "docs/itemized/twin-peaks-310-sample-cache-audit.md": "d0d304385f613639310840d46ea7273adebc45a9874e4d68bc36d1341b9cab3c",
+    "docs/itemized/twin-peaks-310-sample-cache-audit.md": "458dc424bbfbf4d20fff114f9ebb0eeb2c7ddcc5608e6de5ce74fa03ac53eeca",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-08T01:09:27Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/sense8-02.1.xz`
 - Hour directories: 209
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 208 (2514 missing hours)
 - Missing days: 78

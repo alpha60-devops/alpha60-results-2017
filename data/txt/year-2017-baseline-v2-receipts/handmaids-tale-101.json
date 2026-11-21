@@ -6,7 +6,7 @@
     "wikidata_id": "Q25207350",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)"
   },
-  "coverage_sha256": "dd1beac43724178269e13c5212d06ffb99081610cc696f2bf48649f2b929d1d9",
+  "coverage_sha256": "99bea0e170ecb9ef9732845a18cec93a75492bb62375b44b12a0f5e42df7c64e",
   "generated_at": "2026-09-09T02:06:24.271050+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/handmaids-tale-101-data-lt-1080p.webp": "9b7024e41aa582bf82e8d9b4f7a3ad2682aeeaf84eebf4afd3f79546164aa822",
     "docs/itemized/figures/handmaids-tale-101-downloads-by-day-day.svg": "31a084d771260a2edd64507fdc0db8717b7d54e7f4d4683a41d545d1f790b9ef",
     "docs/itemized/figures/handmaids-tale-101-downloads-by-week-handmaids-tale-101-week.svg": "c90df8283abb4d7366dde5c51f046fdeec552039e39b857fd3cc5078304cb38a",
-    "docs/itemized/handmaids-tale-101-sample-cache-audit.md": "6713a5790b686f3c5e452c37572d9ba31bd4764f0c266a6b8c95e4e24013ca07",
+    "docs/itemized/handmaids-tale-101-sample-cache-audit.md": "84fec1fe70fb72255d9247ecf22b47a794d069fe9bda294c5d2fe61e5d83cac0",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

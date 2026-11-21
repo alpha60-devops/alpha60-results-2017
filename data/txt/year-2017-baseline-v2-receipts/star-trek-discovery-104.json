@@ -6,7 +6,7 @@
     "wikidata_id": "Q21296543",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Discovery"
   },
-  "coverage_sha256": "df32df2d25d37801781fae902f3e92e5a915e95e1454d0c2e1dc6dd661725e28",
+  "coverage_sha256": "c02b3ced24e00878a32bea18100bf2e23fe5fcf56b39704e171846747724488c",
   "generated_at": "2026-09-09T01:55:26.072987+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/star-trek-discovery-104-data-lt-1080p.webp": "251164eeb2e58aede5cc71c205a929356ef8b2064c31bb859448a8c50a50e746",
     "docs/itemized/figures/star-trek-discovery-104-downloads-by-day-day.svg": "eceafdb56bc597820b277776800b2d8274f1d43c0875a29aa529135ab324caac",
     "docs/itemized/figures/star-trek-discovery-104-downloads-by-week-star-trek-discovery-104-week.svg": "194b404e4a54c7236c9b064ed3b16a8725a93086d87d66df79757aa7a13bf385",
-    "docs/itemized/star-trek-discovery-104-sample-cache-audit.md": "751ecce6b8b6da219fd77f572d06a28cf716f708c0770ea773d5f15eab434321",
+    "docs/itemized/star-trek-discovery-104-sample-cache-audit.md": "99004ef7c49fa793fb990afa86b6eee151ef9360d9bed8ebd775a3e667f046df",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

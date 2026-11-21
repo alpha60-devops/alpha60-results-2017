@@ -6,7 +6,7 @@
     "wikidata_id": "",
     "wikipedia_url": ""
   },
-  "coverage_sha256": "214d3d94af168c5638a662eb4a5492b2a8b8e80c8a5d458376a635e283be6c05",
+  "coverage_sha256": "6b0a673cc8f209fab36aa5b8c6cda62beb916788b5de20c6764ffab5935696d1",
   "generated_at": "2026-09-08T17:08:16.809985+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/stormy-daniels-2017-data-lt-1080p.webp": "fbf19293b81dc9c7a6421e165a6ac59c680766f3e472fcdf15197f3cd68c3709",
     "docs/itemized/figures/stormy-daniels-2017-downloads-by-day-day.svg": "1df51d94bb4c10a41d050a6face45e36424a6be430776854c13d6d6fcccea5a2",
     "docs/itemized/figures/stormy-daniels-2017-downloads-by-week-stormy-daniels-2017-week.svg": "46743ebfbfb7000a0cb069ea292f816dac186ab4c17b414fe062efcbadb65340",
-    "docs/itemized/stormy-daniels-2017-sample-cache-audit.md": "ffc6dcdabd8207485f5f84d077bf4135450ca4eacf37ae90dce56ccdc80c0374",
+    "docs/itemized/stormy-daniels-2017-sample-cache-audit.md": "0379786a99f29bedeeead90648252dc1f04f2560a6ae9f39437823c730eed747",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

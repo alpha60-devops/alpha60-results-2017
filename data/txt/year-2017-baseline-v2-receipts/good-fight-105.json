@@ -6,7 +6,7 @@
     "wikidata_id": "Q28052823",
     "wikipedia_url": "https://en.wikipedia.org/wiki/The_Good_Fight"
   },
-  "coverage_sha256": "8fa316e69ad7a4a0ce0ed3564d3243db6d366960a059bbaf6eada7dcdd8dce01",
+  "coverage_sha256": "bfb23558e5533d659a17f0bef64d8d08e4facf1b4267b05add8adb647eb88dc8",
   "generated_at": "2026-09-09T02:05:41.448648+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -46,7 +46,7 @@
     "docs/itemized/figures/good-fight-105-data-lt-1080p.webp": "9226848e0b50afb32de557dc3543771d0d60c8dae830d08d790ada10583e067c",
     "docs/itemized/figures/good-fight-105-downloads-by-day-day.svg": "a8f4450ad2864276068cc7bcc56abc0e45e547618848ea53cf13418b173fa417",
     "docs/itemized/figures/good-fight-105-downloads-by-week-good-fight-105-week.svg": "cdc24e79f9f17691095368169c18a73819cac9afba0e6b6d475cfc86b2cd712f",
-    "docs/itemized/good-fight-105-sample-cache-audit.md": "d4e841091d6be8522c2b6f4c38eb269e940d370dcc1092d1411e79b233bbdeff",
+    "docs/itemized/good-fight-105-sample-cache-audit.md": "9911fae786323c192ab866377b9e629cca07176c78d14271f4262408f1dc41a6",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

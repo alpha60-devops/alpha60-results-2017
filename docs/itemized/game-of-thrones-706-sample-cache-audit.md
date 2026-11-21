@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-08T01:09:21Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/game-of-thrones-706.xz`
 - Hour directories: 810
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 11 (27 missing hours)
 - Missing days: 0

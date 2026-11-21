@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-09T01:10:36Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/twin-peaks-310.xz`
 - Hour directories: 83
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 82 (247 missing hours)
 - Missing days: 0

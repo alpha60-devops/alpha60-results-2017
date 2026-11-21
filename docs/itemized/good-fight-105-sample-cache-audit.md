@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-09T01:10:36Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/good-fight-105.xz`
 - Hour directories: 80
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 79 (245 missing hours)
 - Missing days: 0

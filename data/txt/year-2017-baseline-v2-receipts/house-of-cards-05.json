@@ -6,7 +6,7 @@
     "wikidata_id": "Q3330940",
     "wikipedia_url": "https://en.wikipedia.org/wiki/House_of_Cards_(American_TV_series)"
   },
-  "coverage_sha256": "08cb45c14226d06e8d360005185ffcd30a1d079604a6bcc4f59c17206b10801d",
+  "coverage_sha256": "46d9abfc8622cfdae13d7f3dbcf6158c6a02b08e6ee1e7e668a05d2354cb4a8b",
   "generated_at": "2026-09-09T01:53:33.776134+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -48,7 +48,7 @@
     "docs/itemized/figures/house-of-cards-05-data-lt-1080p.webp": "6c9db6343e966e2f1576187e27cb420577294dbfb16f6d3fec683fdee29cebc0",
     "docs/itemized/figures/house-of-cards-05-downloads-by-day-day.svg": "028d839fce63f1f68ea4c4000be3e7537f8ec42423847cfaa3e77631e898edb3",
     "docs/itemized/figures/house-of-cards-05-downloads-by-week-house-of-cards-05-week.svg": "652c280d9ff2c35b58c70700e7aec64124fa6ebb41fb427793a8b382d6219105",
-    "docs/itemized/house-of-cards-05-sample-cache-audit.md": "8607ab5a26221e0b6e944e2a8cfbe5505bb0b0885ccf08a65f9595b4616bdb33",
+    "docs/itemized/house-of-cards-05-sample-cache-audit.md": "a20d5f592b9a41cb5d33f67a6ca974ef51ae9c932dad4bcc6870255f5e2783d5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827"
   },
   "render_receipt": {

@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-09-08T01:09:27Z
 - Sample archive directory: `/mnt/gold/src/alpha60-samples-raw.gold/narcos-03.xz`
 - Hour directories: 657
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (77 missing hours)
 - Missing days: 3

@@ -6,7 +6,7 @@
     "wikidata_id": "Q21500755",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Blade_Runner_2049"
   },
-  "coverage_sha256": "73d176ce6a038c907bc98f6b74a9ec192034e161ef94ba87e922be2f03d7bf1b",
+  "coverage_sha256": "0e36d5ea8046894877e693e1d2c30e3e06ac14952b153d97a97e57c8de683153",
   "generated_at": "2026-09-08T19:08:05.572827+00:00",
   "human_review": null,
   "immutable_inputs": {
@@ -39,7 +39,7 @@
   "media_object": "blade-runner-2049",
   "published_files": {
     "data/csv/bytes/blade-runner-2049-cumulative-detail.2017-btiha-itemized-by-bytes.csv": "f8e42ef0e623f28a859e1d1b48668164e5d0c88aa11c26bdac9777112daf670a",
-    "docs/itemized/blade-runner-2049-sample-cache-audit.md": "a7924ea754a2c478c65cf2172508426e0e3bb1ed486744855ead594635827104",
+    "docs/itemized/blade-runner-2049-sample-cache-audit.md": "9a33c5428632c01b57b67d6dd07a2c09c425614bbb3d67c0cf6bc1c80c0786f8",
     "docs/itemized/figures/blade-runner-2049-carto-4k.webp": "e7da7ca5609033e929339c1380eab8aecddae3b1519eb3b4d93fbd3312225924",
     "docs/itemized/figures/blade-runner-2049-carto.png": "a337e3112d82b3519b3b9735b27d88f8adf85246271023622cdbf248b53e351c",
     "docs/itemized/figures/blade-runner-2049-cumulative-detail-btiha-itemized-by-bytes.svg": "060bd94315a0c1f5a9c7e95e4b00931295aaf648ac3584e37e6ab6ce592d3629",
