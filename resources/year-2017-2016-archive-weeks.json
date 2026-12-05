@@ -1,0 +1,1542 @@
+{
+  "schema": "alpha60.archived-weekly-observations/1",
+  "source_year": 2016,
+  "year": 2017,
+  "torrent_revision": "1910198394156bc8490cec5d1f1a334dc2e2bbf2",
+  "metadata_revision": "8db7cb5a46daf771af0c33b3d61949b81dc5a454",
+  "series": {
+    "game-of-thrones-610": {
+      "collection_key": "game-of-thrones-610",
+      "title": "Game of Thrones",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#game-of-thrones-610",
+      "sample_duration": "2016-12-10-to-2017-02-26",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-12-10",
+          "sample_dates": [
+            "2016-12-10"
+          ],
+          "sample_reports": 397,
+          "udownloaders_total": 9088
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-12-17",
+          "sample_dates": [
+            "2016-12-19"
+          ],
+          "sample_reports": 450,
+          "udownloaders_total": 17309
+        },
+        {
+          "number": "week-00008",
+          "week_start": "2017-01-28",
+          "sample_dates": [
+            "2017-01-29"
+          ],
+          "sample_reports": 450,
+          "udownloaders_total": 22810
+        },
+        {
+          "number": "week-00009",
+          "week_start": "2017-02-04",
+          "sample_dates": [
+            "2017-02-07"
+          ],
+          "sample_reports": 450,
+          "udownloaders_total": 26195
+        },
+        {
+          "number": "week-00012",
+          "week_start": "2017-02-25",
+          "sample_dates": [
+            "2017-02-25",
+            "2017-02-26"
+          ],
+          "sample_reports": 1800,
+          "udownloaders_total": 37286
+        }
+      ],
+      "torrent_files": 25,
+      "distinct_infohashes": 25,
+      "catalog_sha256": "2967d9b941d586ca58a1285067aea23f812d9578028a17df3dad0b9a18013c65",
+      "source_entries": [
+        {
+          "entry": "2016-12-10-at-23-00",
+          "sha256": "32d84e4c8903857001a1e25e3ddeeade967c889032855462982405775777a1a1"
+        },
+        {
+          "entry": "2016-12-19-at-09-35",
+          "sha256": "006b909577b986adcf0484485ca826bb5b8d433ce146a9a0229c3e57374d4433"
+        },
+        {
+          "entry": "2017-01-29-at-18-00",
+          "sha256": "a5d7c39f040cbed748574e9e61552e32e50701e3f579a2efba63cc2d6d0b436a"
+        },
+        {
+          "entry": "2017-02-07-at-19-16",
+          "sha256": "17e86b7f4783258939ce9a5339319ab2a28d097aece177fd0fbdac5ce7aee80e"
+        },
+        {
+          "entry": "2017-02-25-at-19-00",
+          "sha256": "64c7524e81ddd98513464d45fab545b92a44ecff46c300ca5ad8adda7fa43d04"
+        },
+        {
+          "entry": "2017-02-25-at-23-00",
+          "sha256": "c2101e6a6eb0c518d46bb86cea008fae187dc106e3452372ef8419b222305d45"
+        },
+        {
+          "entry": "2017-02-26-at-03-00",
+          "sha256": "6d2b982e224c44ec3d2193e28e74feb39b4b159c283586597c17a9bf5db5d3d8"
+        },
+        {
+          "entry": "2017-02-26-at-07-00",
+          "sha256": "709df5e41c7da1fd14d33d4df736082bf66332b1de78f4e6b195ff8273d45b0f"
+        }
+      ],
+      "sample_reports": 3547,
+      "reports_matched_by_alias": 46,
+      "out_of_collection_reports": 0
+    },
+    "linux-distros": {
+      "collection_key": "linux-distros",
+      "title": "Linux Distributions",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#linux-distros",
+      "sample_duration": "2016-11-22-to-2017-12-13",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-11-22",
+          "sample_dates": [
+            "2016-11-22",
+            "2016-11-23",
+            "2016-11-27"
+          ],
+          "sample_reports": 168,
+          "udownloaders_total": 11638
+        },
+        {
+          "number": "week-00003",
+          "week_start": "2016-12-06",
+          "sample_dates": [
+            "2016-12-10"
+          ],
+          "sample_reports": 66,
+          "udownloaders_total": 14833
+        },
+        {
+          "number": "week-00018",
+          "week_start": "2017-03-21",
+          "sample_dates": [
+            "2017-03-25"
+          ],
+          "sample_reports": 450,
+          "udownloaders_total": 22284
+        },
+        {
+          "number": "week-00034",
+          "week_start": "2017-07-11",
+          "sample_dates": [
+            "2017-07-16"
+          ],
+          "sample_reports": 113,
+          "udownloaders_total": 33492
+        },
+        {
+          "number": "week-00048",
+          "week_start": "2017-10-17",
+          "sample_dates": [
+            "2017-10-19",
+            "2017-10-20"
+          ],
+          "sample_reports": 18888,
+          "udownloaders_total": 76868
+        },
+        {
+          "number": "week-00050",
+          "week_start": "2017-10-31",
+          "sample_dates": [
+            "2017-11-04"
+          ],
+          "sample_reports": 69,
+          "udownloaders_total": 76868
+        },
+        {
+          "number": "week-00056",
+          "week_start": "2017-12-12",
+          "sample_dates": [
+            "2017-12-12",
+            "2017-12-13"
+          ],
+          "sample_reports": 693,
+          "udownloaders_total": 98001
+        }
+      ],
+      "torrent_files": 290,
+      "distinct_infohashes": 290,
+      "catalog_sha256": "b96e79cbf670e23b7512b49c5a3fa81c6425841af3c5fd917380d05a2147225a",
+      "source_entries": [
+        {
+          "entry": "2016-11-22-at-21-00.tar.xz",
+          "sha256": "4ce7c28b7187080963334dcc71bbea3a0ff23828998ae8c28bf0221a548f1034"
+        },
+        {
+          "entry": "2016-11-23-at-08-04.tar.xz",
+          "sha256": "d8a90186cbf4c9dd4201a021284eb17520b8104ca2b51cb1f96edea60f15aa9c"
+        },
+        {
+          "entry": "2016-11-27-at-09-37.tar.xz",
+          "sha256": "a1bde179aceb90507d8d4bc21efa86f62edfcb6ab55eda6d802ef6b50acd72cd"
+        },
+        {
+          "entry": "2016-12-10-at-14-53.tar.xz",
+          "sha256": "8902f6e76043e648ad4a669e5f4a22777b2acf4962a6e7b55f9c117899321ab5"
+        },
+        {
+          "entry": "2017-03-25-at-12-05.tar.xz",
+          "sha256": "d458fa00fb3fe29b4d0b1f6ce0b1e2b3c844280997a9b94369b9d8f018752b29"
+        },
+        {
+          "entry": "2017-07-16-at-12-58.tar.xz",
+          "sha256": "821906a892003e6857df9b00338001019080ecc29b211ee80da8f8ad3175552f"
+        },
+        {
+          "entry": "2017-10-19-at-10-36.tar.xz",
+          "sha256": "e6ba679530cc1286c60a6b1ce0b0195c9b38836c37aa2856b6c238cb68e2bfe9"
+        },
+        {
+          "entry": "2017-10-19-at-11-00.tar.xz",
+          "sha256": "920a0fa951c125582bf027b60d1505d756b956f6f1d80357d928936c15828185"
+        },
+        {
+          "entry": "2017-10-19-at-12-00.tar.xz",
+          "sha256": "1aed2f559e9025655de43266255b36027dcce807b6babe3f074aa15b40267490"
+        },
+        {
+          "entry": "2017-10-19-at-13-00.tar.xz",
+          "sha256": "79acaa3df3c62734db72654656936b8cc7ddf05a30f9ba7aa24ca1e9322dd3a4"
+        },
+        {
+          "entry": "2017-10-19-at-14-00.tar.xz",
+          "sha256": "77d27e406db4c39f2b161b18c09bf35da4d1ba843d8699c688ae875e2b300458"
+        },
+        {
+          "entry": "2017-10-19-at-15-00.tar.xz",
+          "sha256": "c9f4cd1a0843d3f916a0dce9730c9a6ace42b0b0d4fa30bbe9b871cff7275287"
+        },
+        {
+          "entry": "2017-10-19-at-16-00.tar.xz",
+          "sha256": "23fbd6122938938fda8b47c46e5c8d6281b1094749c9eaa13f622a83b187755e"
+        },
+        {
+          "entry": "2017-10-19-at-17-00.tar.xz",
+          "sha256": "8ea3e0987dddce0dc448daceba9c8893c17b66bcd30e98eebdd213512e6c85d6"
+        },
+        {
+          "entry": "2017-10-19-at-18-00.tar.xz",
+          "sha256": "cc57ab0e9bb57d77bee252161ebd5ef3b73fe26001b45c8e6157ac28d45e753e"
+        },
+        {
+          "entry": "2017-10-19-at-19-00.tar.xz",
+          "sha256": "843547e555254a4f234b850f4da78ae152cfe575512f0b82f61064fe218db248"
+        },
+        {
+          "entry": "2017-10-19-at-20-00.tar.xz",
+          "sha256": "ad950b22f4e08d3a86fdc514937bacc0c1f9cd264c51ba2a2459336c9f699951"
+        },
+        {
+          "entry": "2017-10-19-at-21-00.tar.xz",
+          "sha256": "751fcb4f2dd78ea40d2e7920ce22ebbb48069d49ea0ecb4f6208c222b3db3d9e"
+        },
+        {
+          "entry": "2017-10-19-at-22-00.tar.xz",
+          "sha256": "eb06800aa1a02750a39b660170c9b28ebda3f9a7f1264c5e94952d8f58040396"
+        },
+        {
+          "entry": "2017-10-19-at-23-00.tar.xz",
+          "sha256": "979499b72424b75d5dcfe3bcb96dfc482003d9d397adb878123a025107f79395"
+        },
+        {
+          "entry": "2017-10-20-at-00-00.tar.xz",
+          "sha256": "3dbf2177a935bd9049da68fce0848b51d62cdbce7a65c11d6ebda2a44e7af9ee"
+        },
+        {
+          "entry": "2017-10-20-at-01-00.tar.xz",
+          "sha256": "60c34d4a1924055f0b2223f95e408b1d703927cee2f27012aa06e0cf4e2506f8"
+        },
+        {
+          "entry": "2017-10-20-at-02-00.tar.xz",
+          "sha256": "613c85e93a60d8620c32ab4dfea9cf4d5769be3fbe1781365d450e6b0300a10b"
+        },
+        {
+          "entry": "2017-10-20-at-03-00.tar.xz",
+          "sha256": "63c3f620be335c7ef58def1d1bd42395daf2c472b38a132b06d82a8ce645356f"
+        },
+        {
+          "entry": "2017-10-20-at-04-00.tar.xz",
+          "sha256": "47aa0fe41afb743dd59f0b962a2417c19d06e7b073c92a881c49f715db9460e0"
+        },
+        {
+          "entry": "2017-10-20-at-05-00.tar.xz",
+          "sha256": "408c6759484ce27e60775ef0df026e107d50cd2d742e3c453db5e9451f73346c"
+        },
+        {
+          "entry": "2017-10-20-at-06-00.tar.xz",
+          "sha256": "3dcd50eb08c075ae758c63ea1a5270146b985ccedb8297e7e07f5c15addc6d54"
+        },
+        {
+          "entry": "2017-10-20-at-07-00.tar.xz",
+          "sha256": "94a4d6ba75ff6418facbd3391b0aa6a9831c401327a8e409bf6b7b5cba402758"
+        },
+        {
+          "entry": "2017-10-20-at-08-00.tar.xz",
+          "sha256": "25e88cb172592ce44720b52766928d92f7325fbe18f2b6b990414fa05486f571"
+        },
+        {
+          "entry": "2017-10-20-at-09-00.tar.xz",
+          "sha256": "402eddc7a42f36035d9100935515f2d07257e5d8dec968f3753d1c0053e7ab90"
+        },
+        {
+          "entry": "2017-10-20-at-10-00.tar.xz",
+          "sha256": "ff7e75460f28ce4029fa76c6b7f3720398e85f918d351c840a573a669e08d68c"
+        },
+        {
+          "entry": "2017-10-20-at-11-00.tar.xz",
+          "sha256": "becb042bddf4c5d6000ae6b0438764e079deffc66621ad15c6c616dfb16a6ba8"
+        },
+        {
+          "entry": "2017-10-20-at-12-00.tar.xz",
+          "sha256": "f39fc99dd6c6b18ed598447f378a5ae4975cf361fc1d8fd0ccc85df52d892f32"
+        },
+        {
+          "entry": "2017-11-04-at-21-03.tar.xz",
+          "sha256": "21635035f33457f5ff17159dedb3141ef8ff8849baba1d5a3c7d9fcc640061a0"
+        },
+        {
+          "entry": "2017-11-04-at-21-47.tar.xz",
+          "sha256": "61fa3a066b1b931b254ff84c6cf9b3e9424a0e4d4c273bcf45a226a13205379f"
+        },
+        {
+          "entry": "2017-12-12-at-23-30.tar.xz",
+          "sha256": "4ab01997793f820a56c0ed96b2c500852879f3366349f2a22865280fb6eabcc5"
+        },
+        {
+          "entry": "2017-12-13-at-17-19.tar.xz",
+          "sha256": "43f4d4ce95b0323626b6ecfacfcdb44d894832812f918a36365f2bb61ef7ae64"
+        }
+      ],
+      "sample_reports": 20447,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    },
+    "narcos-02": {
+      "collection_key": "narcos-02",
+      "title": "Narcos",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#narcos-02",
+      "sample_duration": "2016-12-10-to-2017-02-08",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-12-10",
+          "sample_dates": [
+            "2016-12-10"
+          ],
+          "sample_reports": 36,
+          "udownloaders_total": 1503
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-12-17",
+          "sample_dates": [
+            "2016-12-19"
+          ],
+          "sample_reports": 216,
+          "udownloaders_total": 2252
+        },
+        {
+          "number": "week-00009",
+          "week_start": "2017-02-04",
+          "sample_dates": [
+            "2017-02-08"
+          ],
+          "sample_reports": 216,
+          "udownloaders_total": 2933
+        }
+      ],
+      "torrent_files": 9,
+      "distinct_infohashes": 9,
+      "catalog_sha256": "58531e7bec127b5c7ab72e4c741bad4c41ffd501f92bfab733c2d9ad1e338287",
+      "source_entries": [
+        {
+          "entry": "20161210-narcos.tar.xz",
+          "sha256": "170cf5a3c9a3e91325d34dbccff0ece938da75fa6136ecd44857b43952602a98"
+        },
+        {
+          "entry": "20161219-narcos.tar.xz",
+          "sha256": "96336f72be9a22e4e7bf3c53e1cb241b4284b87a431cd533a1621ec9295fcfe9"
+        },
+        {
+          "entry": "20170128-narcos.tar.xz",
+          "sha256": "b2cfe5a4e81e896e6dd6afac674798897949a273b380834ec242cc0f04fc9e7f"
+        },
+        {
+          "entry": "20170208-narcos.tar.xz",
+          "sha256": "7c3d4f9138c004165c5ae8ed4f6e3129f539f645b8a1eb09b368e802be1d2b5f"
+        }
+      ],
+      "sample_reports": 468,
+      "reports_matched_by_alias": 117,
+      "out_of_collection_reports": 207
+    },
+    "oa-01": {
+      "collection_key": "oa-01",
+      "title": "The OA",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#oa-01",
+      "sample_duration": "2016-12-17-to-2017-03-23",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-12-17",
+          "sample_dates": [
+            "2016-12-17",
+            "2016-12-18",
+            "2016-12-19",
+            "2016-12-20",
+            "2016-12-21",
+            "2016-12-22",
+            "2016-12-23"
+          ],
+          "sample_reports": 16578,
+          "udownloaders_total": 284436
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-12-24",
+          "sample_dates": [
+            "2016-12-24",
+            "2016-12-25",
+            "2016-12-26",
+            "2016-12-27",
+            "2016-12-28",
+            "2016-12-29",
+            "2016-12-30"
+          ],
+          "sample_reports": 21672,
+          "udownloaders_total": 405450
+        },
+        {
+          "number": "week-00003",
+          "week_start": "2016-12-31",
+          "sample_dates": [
+            "2016-12-31",
+            "2017-01-01"
+          ],
+          "sample_reports": 3913,
+          "udownloaders_total": 424157
+        },
+        {
+          "number": "week-00010",
+          "week_start": "2017-02-18",
+          "sample_dates": [
+            "2017-02-23",
+            "2017-02-24"
+          ],
+          "sample_reports": 4644,
+          "udownloaders_total": 441377
+        },
+        {
+          "number": "week-00014",
+          "week_start": "2017-03-18",
+          "sample_dates": [
+            "2017-03-23"
+          ],
+          "sample_reports": 4644,
+          "udownloaders_total": 450889
+        }
+      ],
+      "torrent_files": 43,
+      "distinct_infohashes": 43,
+      "catalog_sha256": "32393483d06002c6bfe35a0aa5302c02992205bfa6a9e8b9ffcf011175059f43",
+      "source_entries": [
+        {
+          "entry": "2016-12-17-at-01-07.tar.xz",
+          "sha256": "35b8a4d972c07f0766d493f4d47758cbf3e31a8d5cca2bc0e2853978b6b43d23"
+        },
+        {
+          "entry": "2016-12-17-at-07-07.tar.xz",
+          "sha256": "90de15726fa2affcde90d19c39e66658b44f1e4281c60187ec3141eac8724fdd"
+        },
+        {
+          "entry": "2016-12-17-at-19-10.tar.xz",
+          "sha256": "44248bf675700a6ba7b6ab45f6b2d1c9f77525f713e93e16c6203a56408e5c7d"
+        },
+        {
+          "entry": "2016-12-18-at-01-10.tar.xz",
+          "sha256": "3faaaa447978162e705bd6f58da806a8f2cb44a62d585e5cecbb3e3b8b788890"
+        },
+        {
+          "entry": "2016-12-18-at-07-10.tar.xz",
+          "sha256": "37a910de80dc9e490089bd438dbdb967009b56d88b42a896578c2b0493082f93"
+        },
+        {
+          "entry": "2016-12-18-at-13-10.tar.xz",
+          "sha256": "2fc2cf12e529afbcbb51d7b1da5d3881fc5bee192d0c38baa9de5dc068cd3a9f"
+        },
+        {
+          "entry": "2016-12-18-at-19-10.tar.xz",
+          "sha256": "e73660dd3053e91a98dddd29ba8420bfbbb806d4551a9a7e825ed57491e07b35"
+        },
+        {
+          "entry": "2016-12-19-at-01-10.tar.xz",
+          "sha256": "28b3a6681bfb7e384b56351354350f68882ff8699d3a3cff68aa5d067df2f043"
+        },
+        {
+          "entry": "2016-12-19-at-07-10.tar.xz",
+          "sha256": "5312f1dfe002590e12fac2fa80954ad161d600517c785aa69b8d5a0814a6c5e4"
+        },
+        {
+          "entry": "2016-12-19-at-13-10.tar.xz",
+          "sha256": "301b86c0b3ab235b1fb60b8bfc37b19d0bf288678bedad28629e17e994108c2f"
+        },
+        {
+          "entry": "2016-12-19-at-19-10.tar.xz",
+          "sha256": "8bdefa69f80490ed5b0fe7872765ed4ca256bc93e71184613b43b34ddff0fbb3"
+        },
+        {
+          "entry": "2016-12-20-at-01-10.tar.xz",
+          "sha256": "350afe6fee6ebc3dffbc77a693c00e024040fa159110c2b11607a5e3e3a5ab59"
+        },
+        {
+          "entry": "2016-12-20-at-07-10.tar.xz",
+          "sha256": "8a206a7509101834f144115ef1e1f86a57ba78869bcc8d8a5a61538cecc8565b"
+        },
+        {
+          "entry": "2016-12-20-at-13-10.tar.xz",
+          "sha256": "a1d95e8989c490fae1857aa4c07ccc09c210e18cda3515920018d9aa4de0d7ea"
+        },
+        {
+          "entry": "2016-12-20-at-19-10.tar.xz",
+          "sha256": "1e9bc77e3dbc6feb2218d603f49c47d12bfa290c7cba56a328fffcd6c8582289"
+        },
+        {
+          "entry": "2016-12-21-at-01-10.tar.xz",
+          "sha256": "93a84d1811dc88b7d0b5f325957ab759c1a29ce3e5abebb73ab80085f5d43463"
+        },
+        {
+          "entry": "2016-12-21-at-07-10.tar.xz",
+          "sha256": "fda1aede74ed7d20cb00cb0fe1d48c856fe70d8dba2cb7b7ae96631d7b735c04"
+        },
+        {
+          "entry": "2016-12-21-at-13-10.tar.xz",
+          "sha256": "9471a6f2b7a56abfebae48a7e3fda280c88bf3aec44ad523a9904d345883fb25"
+        },
+        {
+          "entry": "2016-12-21-at-19-10.tar.xz",
+          "sha256": "4720e46ce77f7f161d1b70504271a16085c3a923c0bf006c0bf726d2525f8903"
+        },
+        {
+          "entry": "2016-12-22-at-01-10.tar.xz",
+          "sha256": "4e657aeff23e3573a100f0cf60644860a2bd92169c042d65cc2c867f97914c3b"
+        },
+        {
+          "entry": "2016-12-22-at-07-10.tar.xz",
+          "sha256": "c1ca358e94ab3f1a2cf24d1762b84d1e7e15b95340f50207515797c678631c7c"
+        },
+        {
+          "entry": "2016-12-22-at-13-10.tar.xz",
+          "sha256": "c6ddf4f42ce535995d7a1ce18b75a3f5f7c6549b61008a645d62f8cf2107f1a3"
+        },
+        {
+          "entry": "2016-12-22-at-19-10.tar.xz",
+          "sha256": "d79c5eea040b6853c3e45d967b9ace46eeb04e53f392147aca8231aa32074cdb"
+        },
+        {
+          "entry": "2016-12-23-at-01-10.tar.xz",
+          "sha256": "811b4057ef1c56772a45bfbc01bd5b9c3d1bc385344fa0477ae08482d3dd8c55"
+        },
+        {
+          "entry": "2016-12-23-at-07-10.tar.xz",
+          "sha256": "9fcc10dca501249c902227dc1e830bcb7b220cab31cd2b010f4e2d3a17bfa5fd"
+        },
+        {
+          "entry": "2016-12-23-at-13-10.tar.xz",
+          "sha256": "a52a0560c16350942093e2a60bfbe72f0f99a06b009a632f8fbb344d806e195d"
+        },
+        {
+          "entry": "2016-12-23-at-19-10.tar.xz",
+          "sha256": "8b9045a96a919a579d59ddc9b337dc806b9624fee5dc7ada48123c120dc26a84"
+        },
+        {
+          "entry": "2016-12-24-at-01-10.tar.xz",
+          "sha256": "559c4893da0c31eae6016b3d5d9c6984e835f5e4cd694e8af7d7c545c23b9c18"
+        },
+        {
+          "entry": "2016-12-24-at-07-10.tar.xz",
+          "sha256": "1a3f8bbbcb6811212df7bae118273e585e69d8b93f39245db9b40e09a6ba488f"
+        },
+        {
+          "entry": "2016-12-24-at-13-10.tar.xz",
+          "sha256": "6bae7568c70138ea0bb2b3e665d5e1a40ebd42f39217863d6578aa0b52ef835d"
+        },
+        {
+          "entry": "2016-12-24-at-19-10.tar.xz",
+          "sha256": "a4376512656dcada71f7a2621fd4cf06bc97cdc33c3f44144e36c82e4031e835"
+        },
+        {
+          "entry": "2016-12-25-at-01-10.tar.xz",
+          "sha256": "f1d2345190022883de28d90551c6587d04c4b0d5eff9df70144087fb721413c6"
+        },
+        {
+          "entry": "2016-12-25-at-07-10.tar.xz",
+          "sha256": "a5347deebeb64b174076296197f5ec82d7428594a015a4387bb0aedddd15a2b9"
+        },
+        {
+          "entry": "2016-12-25-at-13-10.tar.xz",
+          "sha256": "c57ceb96f959834321dfeb974e7f033d7f2be63ad878030f573f681190d6d519"
+        },
+        {
+          "entry": "2016-12-25-at-19-10.tar.xz",
+          "sha256": "d1ded5de0c7f611f5261110912bab48e033fcc4445e317c2f05c4a94ef647914"
+        },
+        {
+          "entry": "2016-12-26-at-01-10.tar.xz",
+          "sha256": "b00926f3aed55fc64e344e664fc565c4d00772867686fdaafebd4d08389c6f1c"
+        },
+        {
+          "entry": "2016-12-26-at-07-10.tar.xz",
+          "sha256": "fcb68d77e46abbe3940fd1927702a4c5c2309af90238ca33a2404b244b582eb2"
+        },
+        {
+          "entry": "2016-12-26-at-13-10.tar.xz",
+          "sha256": "f57d3990044cf7c8282da871f6edd587cc461f1b854b55039f3c08500812c24b"
+        },
+        {
+          "entry": "2016-12-26-at-19-10.tar.xz",
+          "sha256": "4e8b2a3983275876340c1053807406be5dda524472bf367100b90d39a8e7664f"
+        },
+        {
+          "entry": "2016-12-27-at-01-10.tar.xz",
+          "sha256": "ce637e8bb83a9fae928882b14bf95ed37e08d606a33d4f256f9a30cc12e30a51"
+        },
+        {
+          "entry": "2016-12-27-at-07-10.tar.xz",
+          "sha256": "c02be2bd4168aa1c1adc0281064ed9e199f6c55f4a09503f02afc34d351487e3"
+        },
+        {
+          "entry": "2016-12-27-at-13-10.tar.xz",
+          "sha256": "2388178a63b925115f703be7f99ed1cc60633ce001020d36351c6f33be13558b"
+        },
+        {
+          "entry": "2016-12-27-at-19-10.tar.xz",
+          "sha256": "938ff486586c46fe7c2c484a729cb4f54b78f10cdc93508da16dce7aaa54dcc3"
+        },
+        {
+          "entry": "2016-12-28-at-01-10.tar.xz",
+          "sha256": "fba38d6838e28e08bf96bf376075ce85bb4d532e355cc2bf6e57b654d7f66300"
+        },
+        {
+          "entry": "2016-12-28-at-07-10.tar.xz",
+          "sha256": "ccff71bb0eb08e471507071b13b3235858ceb0b8bd54597786a50ac83d5445cd"
+        },
+        {
+          "entry": "2016-12-28-at-13-10.tar.xz",
+          "sha256": "5eb1bcb0677d3e271546df85898d035107585915631a7d2c2bd78c184c1555f5"
+        },
+        {
+          "entry": "2016-12-28-at-19-10.tar.xz",
+          "sha256": "9f1b24a1cd9b6b3f12267cd02a1b5dbeed7c3164882022a9c53843ea94a2e1d8"
+        },
+        {
+          "entry": "2016-12-29-at-01-10.tar.xz",
+          "sha256": "4f0ac0e7775ff737bf9541b11958b70243e140507e5b1113ac357fa0fd1911af"
+        },
+        {
+          "entry": "2016-12-29-at-07-10.tar.xz",
+          "sha256": "7d285b47170eb00251ae1e4ea173f41a68bc3a62e358d6cd92b00cea49a50270"
+        },
+        {
+          "entry": "2016-12-29-at-13-10.tar.xz",
+          "sha256": "b1fa28d471925d6f0853b9f8a1b7a81d1edaa391dc22367a4aecdadbeae3eb99"
+        },
+        {
+          "entry": "2016-12-29-at-19-10.tar.xz",
+          "sha256": "cb728651146f2716886739886216fcb6810c0ef72f9b41c85f3f11f7391da130"
+        },
+        {
+          "entry": "2016-12-30-at-01-10.tar.xz",
+          "sha256": "eab3e66e9caef5a97cf75648bc7ce8e7e7a55ac392ce767fd21284c77159eb24"
+        },
+        {
+          "entry": "2016-12-30-at-07-10.tar.xz",
+          "sha256": "934add98f379a19ef9eedc108336d528c4283c6926bc9cf5506c0d703feb6a64"
+        },
+        {
+          "entry": "2016-12-30-at-13-10.tar.xz",
+          "sha256": "2f5d318ce12906651b5e21c1242c82b55daee8d880ea7f0ac797aa13ad2ab990"
+        },
+        {
+          "entry": "2016-12-30-at-19-10.tar.xz",
+          "sha256": "3d9e64a13ebfcc6980136645640469431e439a829b836600493840acc0d66f4f"
+        },
+        {
+          "entry": "2016-12-31-at-01-10.tar.xz",
+          "sha256": "c87b3f35b921dcba9337f08866b623b23301ea157e0554476e767bb7bcc3f895"
+        },
+        {
+          "entry": "2016-12-31-at-07-10.tar.xz",
+          "sha256": "36ad88dd96c46f8d754ccda54d72ecb81808f8341db63d47a8f0e06e600de79b"
+        },
+        {
+          "entry": "2016-12-31-at-13-10.tar.xz",
+          "sha256": "9c0902ba9728b3d246ce5faece2e50dbeb561a4e59b682ea0a459cf37802e5f0"
+        },
+        {
+          "entry": "2016-12-31-at-19-10.tar.xz",
+          "sha256": "3603a4510fb5ea1ffd806f3efafc64107d972102f66c5375b49698c5979a82dc"
+        },
+        {
+          "entry": "2017-01-01-at-01-10.tar.xz",
+          "sha256": "f17b4d268cba736a6417e846efa51a890f011ee33d92d248617d42e434baec53"
+        },
+        {
+          "entry": "2017-01-01-at-07-10.tar.xz",
+          "sha256": "b31cb545b8b9d81721dbf741399e27bbd6c112fbb3df7e7c4c57542b31c5a439"
+        },
+        {
+          "entry": "2017-02-23-at-19-00.tar.xz",
+          "sha256": "48c3032c7a14ff1c26e2806d81ec22ffd488e8c2ccb8b161d34ade4fd8f3125b"
+        },
+        {
+          "entry": "2017-02-23-at-23-00.tar.xz",
+          "sha256": "59a856dab0b6e6dc289c0d7ddbe1a5e72bd59c50f068c73e48fe4f6922c4a672"
+        },
+        {
+          "entry": "2017-02-24-at-03-00.tar.xz",
+          "sha256": "d1b6f50010f4fff4b0d3ea6d2e49b7f36bd61e885fe5ee515ca9d858268044e9"
+        },
+        {
+          "entry": "2017-02-24-at-07-00.tar.xz",
+          "sha256": "c808e305ccbc119230ec380f869949f1da6373824453c683956cecddb1056cc2"
+        },
+        {
+          "entry": "2017-02-24-at-11-00.tar.xz",
+          "sha256": "e33605ae13f857ed3df92044fff7a57dd96ed0d2c1d6f14264f991f487bd9f50"
+        },
+        {
+          "entry": "2017-02-24-at-15-00.tar.xz",
+          "sha256": "d97080aafcb9ec8df2891cc2c65b9807ce779e3242fed1621e5858e268f1edd1"
+        },
+        {
+          "entry": "2017-03-23-at-00-00.tar.xz",
+          "sha256": "1db308c9a2c33abdc9b8052f8b0143d239640938ec6d3b08a486665c819a40f1"
+        },
+        {
+          "entry": "2017-03-23-at-04-00.tar.xz",
+          "sha256": "9f27abdca062ced61f561a0eaf81542a511742a02fed801609d1b929f7ec9dd7"
+        },
+        {
+          "entry": "2017-03-23-at-08-00.tar.xz",
+          "sha256": "1f9c73e05493d1e0ccb7f3a467583e73fb2b768d3eb1b52004484d52ba31857f"
+        },
+        {
+          "entry": "2017-03-23-at-12-00.tar.xz",
+          "sha256": "e9f2ea50c4bc896e4124df4ca3023aa1dd8971a1752932639432f580e70fc6b3"
+        },
+        {
+          "entry": "2017-03-23-at-16-00.tar.xz",
+          "sha256": "a8a1dccf8209232003bbadff8a4f61d9524aee8b4775413602ca4482ff4a1a6c"
+        },
+        {
+          "entry": "2017-03-23-at-20-00.tar.xz",
+          "sha256": "f541195c38ede4724e2be5b5d7af5e0bdaac441e7239b43cf42c7af424ef74c6"
+        }
+      ],
+      "sample_reports": 51451,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    },
+    "paik,nam-june": {
+      "collection_key": "paik,nam-june",
+      "title": "Nam June Paik",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#paik-nam-june",
+      "sample_duration": "2016-11-12-to-2017-03-25",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-11-12",
+          "sample_dates": [
+            "2016-11-12",
+            "2016-11-13"
+          ],
+          "sample_reports": 60,
+          "udownloaders_total": 68
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-11-19",
+          "sample_dates": [
+            "2016-11-20"
+          ],
+          "sample_reports": 42,
+          "udownloaders_total": 115
+        },
+        {
+          "number": "week-00003",
+          "week_start": "2016-11-26",
+          "sample_dates": [
+            "2016-11-28"
+          ],
+          "sample_reports": 69,
+          "udownloaders_total": 186
+        },
+        {
+          "number": "week-00005",
+          "week_start": "2016-12-10",
+          "sample_dates": [
+            "2016-12-10"
+          ],
+          "sample_reports": 69,
+          "udownloaders_total": 215
+        },
+        {
+          "number": "week-00012",
+          "week_start": "2017-01-28",
+          "sample_dates": [
+            "2017-01-28"
+          ],
+          "sample_reports": 207,
+          "udownloaders_total": 291
+        },
+        {
+          "number": "week-00020",
+          "week_start": "2017-03-25",
+          "sample_dates": [
+            "2017-03-25"
+          ],
+          "sample_reports": 414,
+          "udownloaders_total": 336
+        }
+      ],
+      "torrent_files": 23,
+      "distinct_infohashes": 23,
+      "catalog_sha256": "3fd08925dfdca847a7db97e41d7ead16002dd6c6e6a8b1488ccf124f728283d4",
+      "source_entries": [
+        {
+          "entry": "2016-11-12-at-07-00.tar.xz",
+          "sha256": "39fd1bbf6438576d840d52dedfbd7b5128854b98862af3907ca21db63fd2fb17"
+        },
+        {
+          "entry": "2016-11-13-at-08-46.tar.xz",
+          "sha256": "effa0ca1c39807d9a2d7741c702d111428ffdb3896f9eeac192cac75c524cba2"
+        },
+        {
+          "entry": "2016-11-20-at-10-32.tar.xz",
+          "sha256": "3ea149e21d1cf6b2e4e1731e728b9990ac0e55f2438b3f4b18524a09bba433b1"
+        },
+        {
+          "entry": "2016-11-28-at-18-55.tar.xz",
+          "sha256": "7eb007f32584adc78c0ee2a599e2cc0478b829bed3de1758fe8ae06f98b21084"
+        },
+        {
+          "entry": "2016-12-10-at-14-45.tar.xz",
+          "sha256": "99788bb492f015e67568b03d78fece3019c118eceeaeeb1505f3bee4b2a70c45"
+        },
+        {
+          "entry": "2017-01-28-at-13-31.tar.xz",
+          "sha256": "639990191541130ce077f06923ded0777c7130fc79a72e70dc4826fa891450db"
+        },
+        {
+          "entry": "2017-03-25-at-20-00.tar.xz",
+          "sha256": "ebe4cdda370ebdfef71c46a1602c80b0f87b8b5390b96d5f822e473c4bb6e678"
+        }
+      ],
+      "sample_reports": 861,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    },
+    "walking-dead-708": {
+      "collection_key": "walking-dead-708",
+      "title": "The Walking Dead",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#walking-dead-708",
+      "sample_duration": "2016-12-12-to-2017-01-05",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-12-12",
+          "sample_dates": [
+            "2016-12-12",
+            "2016-12-13",
+            "2016-12-14",
+            "2016-12-15",
+            "2016-12-16",
+            "2016-12-17",
+            "2016-12-18"
+          ],
+          "sample_reports": 12991,
+          "udownloaders_total": 298729
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-12-19",
+          "sample_dates": [
+            "2016-12-19",
+            "2016-12-20",
+            "2016-12-21",
+            "2016-12-22",
+            "2016-12-23",
+            "2016-12-24",
+            "2016-12-25"
+          ],
+          "sample_reports": 13608,
+          "udownloaders_total": 411594
+        },
+        {
+          "number": "week-00003",
+          "week_start": "2016-12-26",
+          "sample_dates": [
+            "2016-12-26",
+            "2016-12-27",
+            "2016-12-28",
+            "2016-12-29",
+            "2016-12-30",
+            "2016-12-31",
+            "2017-01-01"
+          ],
+          "sample_reports": 13608,
+          "udownloaders_total": 495212
+        },
+        {
+          "number": "week-00004",
+          "week_start": "2017-01-02",
+          "sample_dates": [
+            "2017-01-02",
+            "2017-01-03",
+            "2017-01-04",
+            "2017-01-05"
+          ],
+          "sample_reports": 6507,
+          "udownloaders_total": 529907
+        }
+      ],
+      "torrent_files": 27,
+      "distinct_infohashes": 27,
+      "catalog_sha256": "c4bfc3a631fb81053c0e01908556f056ad0d96b784f2766b4e9b03f2eb5412bc",
+      "source_entries": [
+        {
+          "entry": "2016-12-12-at-006h.tar.xz",
+          "sha256": "ab8f931385c66247c1217b657755252ad9d976c07176d6119c260a2b1634d0ca"
+        },
+        {
+          "entry": "2016-12-12-at-012h.tar.xz",
+          "sha256": "30060b8bd83d8f833198dd11d872134d9c3a6b20f1f6dd76120fcfc948601bc2"
+        },
+        {
+          "entry": "2016-12-12-at-018h.tar.xz",
+          "sha256": "09ee7cc38d3ae0b906d178fd0f2d63d5000ade72d7392b63bf92fbc8c76247d0"
+        },
+        {
+          "entry": "2016-12-12-at-024h.tar.xz",
+          "sha256": "e637f761aeb197ff722e3e88d2d9667001439db2db3320a3e2a268f78339aaec"
+        },
+        {
+          "entry": "2016-12-13-at-030h.tar.xz",
+          "sha256": "391f2db92d61e826911e079317ed93d8a12d1cc6d1e534791274a939fdd61cab"
+        },
+        {
+          "entry": "2016-12-13-at-036h.tar.xz",
+          "sha256": "c2f87ee1c3e4708c8896eb0a5cbfb188d9bf4c04b2b547f1693a7d8b19da2840"
+        },
+        {
+          "entry": "2016-12-13-at-042h.tar.xz",
+          "sha256": "69d40aaf305151fdb1eea2c7575557ed3b4bdd1eb6ec89b3995c229ce8a5753e"
+        },
+        {
+          "entry": "2016-12-13-at-048h.tar.xz",
+          "sha256": "7e0c4dc4a8819ba5d8c23ea638820299700ec0bcd05fee27a8838ea5b8630d02"
+        },
+        {
+          "entry": "2016-12-14-at-054h.tar.xz",
+          "sha256": "433d92fdd0de240db2162a1f461eb0620c2314eb572690e476959541c19cc25c"
+        },
+        {
+          "entry": "2016-12-14-at-060h.tar.xz",
+          "sha256": "950118a3232d2ab2a9e50cc831ff12f893d668a832a1dd89d9aca6ad98d51088"
+        },
+        {
+          "entry": "2016-12-14-at-066h.tar.xz",
+          "sha256": "7dd9520a4773a59226c7c1fdf28f118efdc6da1ba84273ccb9c0970eecbab9d8"
+        },
+        {
+          "entry": "2016-12-14-at-072h.tar.xz",
+          "sha256": "08a3424c42146c16e9eda50fa006703d7399524c652dcbd89cc216a404400d20"
+        },
+        {
+          "entry": "2016-12-15-at-078h.tar.xz",
+          "sha256": "20d25dff2194a8df062be3a6dd5bc7e333ea3d60202b2bbfd418a6c013097e66"
+        },
+        {
+          "entry": "2016-12-15-at-084h.tar.xz",
+          "sha256": "74a4353b839ad82ee7236d8bbdf4d7dc62d68fb3f06747ab3d4b824c0e8c5838"
+        },
+        {
+          "entry": "2016-12-15-at-090h.tar.xz",
+          "sha256": "59dac3072bc2639c58445989a9dbc973e10170e84b57fa06efe849c9a251f989"
+        },
+        {
+          "entry": "2016-12-15-at-096h.tar.xz",
+          "sha256": "f76c2925a12a6735d98fb73f731a36261a41f769108c2df8df5a8b96e416871e"
+        },
+        {
+          "entry": "2016-12-16-at-102h.tar.xz",
+          "sha256": "d244f67120bede36af8e63c84cccdc8ca709aef27240e70145199ffc3953a66a"
+        },
+        {
+          "entry": "2016-12-16-at-108h.tar.xz",
+          "sha256": "01e898a32f9468716b5cbeebd9bfb78c319beb8b959ba99d7dab9652570c33e3"
+        },
+        {
+          "entry": "2016-12-16-at-114h.tar.xz",
+          "sha256": "7b01c12c9300add8d1ef37d73c22a5a82e84092f117069725e8fcbbf60b15187"
+        },
+        {
+          "entry": "2016-12-16-at-120h.tar.xz",
+          "sha256": "28c93b647196dc29ee8f02cc9d5e2777e224f6b9b755599699ba9207239b1c2d"
+        },
+        {
+          "entry": "2016-12-17-at-126h.tar.xz",
+          "sha256": "1388c27626dc04ce329be6b4b5b345282da169b8af20d42e49c0e58f92073c5a"
+        },
+        {
+          "entry": "2016-12-17-at-132h.tar.xz",
+          "sha256": "c0c436b57e185351bcb2b95b5186486741a3331c547ac2856a27c682d310b442"
+        },
+        {
+          "entry": "2016-12-17-at-138h.tar.xz",
+          "sha256": "f6d372a9fe071997aeccb21e42ee0b53c3bd9e095bb0e7c7981b5d12aa36850a"
+        },
+        {
+          "entry": "2016-12-17-at-144h.tar.xz",
+          "sha256": "dc9adec5cb91dcf41f6368d0b2fcc97a65756479c3f6f9ebcd2b91875fe60e16"
+        },
+        {
+          "entry": "2016-12-18-at-150h.tar.xz",
+          "sha256": "0706034401ed677e4b07fc23c46bd8f356d75249befe033f7fb12c1ed22e9b31"
+        },
+        {
+          "entry": "2016-12-18-at-156h.tar.xz",
+          "sha256": "1c3a5410dd5edd34e7853d974d5a792bb128e2268612c362f04d235433456c7d"
+        },
+        {
+          "entry": "2016-12-18-at-162h.tar.xz",
+          "sha256": "716b8254bbbae519c9b9e0c27d8ad9a8a592d92a86e6bd1ca6ce4bbc4d51c740"
+        },
+        {
+          "entry": "2016-12-18-at-168h.tar.xz",
+          "sha256": "8db0db34d3f47d6cbe292a0f3e6e418869fa04cc715855f2abd61d679e23497f"
+        },
+        {
+          "entry": "2016-12-19-at-174h.tar.xz",
+          "sha256": "d83a5198c50b4c4f01d46bb6f9fb7f9ffb6e44a3f02082207af0b067b7f30fd6"
+        },
+        {
+          "entry": "2016-12-19-at-180h.tar.xz",
+          "sha256": "b5c7cb5c940e575a455da3179d3b7ff3b28a01ebdb03d369ae6511e568c558ec"
+        },
+        {
+          "entry": "2016-12-19-at-186h.tar.xz",
+          "sha256": "7bae909b3b04924b45cd6968b2192c5d1f5cc5caf1896efb65be425c9e789f85"
+        },
+        {
+          "entry": "2016-12-19-at-192h.tar.xz",
+          "sha256": "6e99ff9706ca303f14163cc191fc1f7005f8201fa0f61c33c4b7085fd0c173e9"
+        },
+        {
+          "entry": "2016-12-20-at-198h.tar.xz",
+          "sha256": "50b3110b92dbd975a07b924acdde53b1b4b6d37879b800aaef01d177ea042c52"
+        },
+        {
+          "entry": "2016-12-20-at-204h.tar.xz",
+          "sha256": "66f4a3f3f6c5d31dc49f1b97c10aef3d656561286bc221555e4e7555f417e8b3"
+        },
+        {
+          "entry": "2016-12-20-at-210h.tar.xz",
+          "sha256": "c7728168f4750d572aa76a0cbe455f8254fef827a0ebf7c852688a34cef17ffe"
+        },
+        {
+          "entry": "2016-12-20-at-216h.tar.xz",
+          "sha256": "55f2af57c632e29c2bb2dc9a8355240f1894ea31d60b07ec5afeb1dc88c8aeac"
+        },
+        {
+          "entry": "2016-12-21-at-18-00.tar.xz",
+          "sha256": "de9ff3857a567cb391be82785000884c2e654fa74b6a8f3f658198d5e8518cfc"
+        },
+        {
+          "entry": "2016-12-21-at-222h.tar.xz",
+          "sha256": "a2e26d1390de31b599fd684b017b1979b52355e9b7edf865cd03ef5c0357c489"
+        },
+        {
+          "entry": "2016-12-21-at-228h.tar.xz",
+          "sha256": "b58199df1741886d95a3a0494a8f6f0fe2caa41eab6ce7d82a56abce50d444ea"
+        },
+        {
+          "entry": "2016-12-21-at-234h.tar.xz",
+          "sha256": "db3139e3c3f7ad3db773a56e0961942f2fc4d5ff6d8abe28411801de198f6c0f"
+        },
+        {
+          "entry": "2016-12-22-at-00-00.tar.xz",
+          "sha256": "43b4994da02d69cff40db1ada42a6c2fa9e593c07649f9f7b514e31908af6836"
+        },
+        {
+          "entry": "2016-12-22-at-06-00.tar.xz",
+          "sha256": "62ed33f731c61c81e8f4208d7d9616b40de63a3072f634cde143421aa50e1e48"
+        },
+        {
+          "entry": "2016-12-22-at-12-00.tar.xz",
+          "sha256": "0d187c53bc36616e7307340addfcc752d13c8e2b8cd58b9921730a3ba8a35f47"
+        },
+        {
+          "entry": "2016-12-22-at-18-00.tar.xz",
+          "sha256": "d6f0929983d814436f1b2775cf1499c644edd42b8d77600aebec31537522ccb0"
+        },
+        {
+          "entry": "2016-12-23-at-00-00.tar.xz",
+          "sha256": "ffd4ea6fc878fbcee77320cb9f94aae072b6694d874bfcc56b5949f4a9ebac36"
+        },
+        {
+          "entry": "2016-12-23-at-06-00.tar.xz",
+          "sha256": "3b8fe3aeb73ed50937c8255fc48c979fc1d98506ea5a685fae9abc1d23c036b5"
+        },
+        {
+          "entry": "2016-12-23-at-12-00.tar.xz",
+          "sha256": "f9fde5d0167ff396775bcd2e6c09d89fd284c45c2cc1e2889ecc4b9a81e6b840"
+        },
+        {
+          "entry": "2016-12-23-at-18-00.tar.xz",
+          "sha256": "450932214e10532c90166b0bf17ee38dce8ccff21f1087aad3393c73bdaae24f"
+        },
+        {
+          "entry": "2016-12-24-at-00-00.tar.xz",
+          "sha256": "a62c1f9473176ae037d6527fd5e6148c94434885d8faa8865fd216ada90abd38"
+        },
+        {
+          "entry": "2016-12-24-at-06-00.tar.xz",
+          "sha256": "4aeb913c0e96922a2efb417239db1c6dc98fe621999c033171cda1de835bc597"
+        },
+        {
+          "entry": "2016-12-24-at-12-00.tar.xz",
+          "sha256": "b54193e262ae37d947f3808119affdaba1a1d2a5f13a1a56203a3bc65dcec1ea"
+        },
+        {
+          "entry": "2016-12-24-at-18-00.tar.xz",
+          "sha256": "349ac4ca9ed16a846ed70222009ad5f0228c4ba509017b5f18e35cb8d157fb3b"
+        },
+        {
+          "entry": "2016-12-25-at-00-00.tar.xz",
+          "sha256": "6db0d0b314d9d8d616e6de0a30fcd3429977766ac9d34e14fb03e9d44e534bf6"
+        },
+        {
+          "entry": "2016-12-25-at-06-00.tar.xz",
+          "sha256": "04f8ce1a63635a0abf89b981a1eebcecf84999564ae833a55b996728eac92fd2"
+        },
+        {
+          "entry": "2016-12-25-at-12-00.tar.xz",
+          "sha256": "5281b9fb732fe3051156cd9c5233ab9e6fa404d6dbd3abed82e2dbc7e788a4da"
+        },
+        {
+          "entry": "2016-12-25-at-18-00.tar.xz",
+          "sha256": "21b3ae057446ffbb42301b26df9b0bbb930f739261308904209e24bb524ebd5b"
+        },
+        {
+          "entry": "2016-12-26-at-00-00.tar.xz",
+          "sha256": "5e19ef62234c5f2507f5b3541f953512935603eb8b456f7e4fea8f1a8b91ddd6"
+        },
+        {
+          "entry": "2016-12-26-at-06-00.tar.xz",
+          "sha256": "82010190c35dc9491b7b20b75898d78aca084f42fd91e7c2fdb2c8dd998becb8"
+        },
+        {
+          "entry": "2016-12-26-at-12-00.tar.xz",
+          "sha256": "3638fe09647e273f8f01a3baed9bd38280735d74e09d4deff1849ba797a93116"
+        },
+        {
+          "entry": "2016-12-26-at-18-00.tar.xz",
+          "sha256": "14cf7cb070c9b9a95ff9f6e590c8a983dfc8c0e09034d54764ba6da785306c11"
+        },
+        {
+          "entry": "2016-12-27-at-00-00.tar.xz",
+          "sha256": "87e0d2fcd8441271e31bcfeb267f793cc363588ae8885b8508f021def25625c8"
+        },
+        {
+          "entry": "2016-12-27-at-06-00.tar.xz",
+          "sha256": "1bb672edd16864a019f2b120c55cc2f1b0de4e9e0fbd8c9d4a475084ad20b152"
+        },
+        {
+          "entry": "2016-12-27-at-12-00.tar.xz",
+          "sha256": "634c3063944957ac9f8a2e713b9c6d5925e188611eff16a94b47a05d9d1da189"
+        },
+        {
+          "entry": "2016-12-27-at-18-00.tar.xz",
+          "sha256": "070f61f8624caf2fac46f03a658c49ab6fa762fd02369b6c831c44451ae8f07d"
+        },
+        {
+          "entry": "2016-12-28-at-00-00.tar.xz",
+          "sha256": "69cd12f3675192bc3bd9ce7fca37c32b1957cb1f161ea20159ae1aa487912ca3"
+        },
+        {
+          "entry": "2016-12-28-at-06-00.tar.xz",
+          "sha256": "2b00f41a0d6cd35da3ab91c3e457dd10a80a7cf4f9d9d705d19ca55d48bab9be"
+        },
+        {
+          "entry": "2016-12-28-at-12-00.tar.xz",
+          "sha256": "ab71058e796a3afa2ecf8b8f755db5479ee9033ad69950c919ba0606695d06a2"
+        },
+        {
+          "entry": "2016-12-28-at-18-00.tar.xz",
+          "sha256": "49392be3ecf8ce5f2b40c115f4da97462831679dbadf78e0deb3feee8d2eec64"
+        },
+        {
+          "entry": "2016-12-29-at-00-00.tar.xz",
+          "sha256": "4d0fb76da6003023dc2a24a545088fff4cc00e5531fc23010eef91375739aa50"
+        },
+        {
+          "entry": "2016-12-29-at-06-00.tar.xz",
+          "sha256": "bf84b80e8f1ae3ddb27dc6f962f87cb4da8734c71a032329bf493759428a256d"
+        },
+        {
+          "entry": "2016-12-29-at-12-00.tar.xz",
+          "sha256": "b53514d2fe5fced342c153fe6c08b05e67d6c9b2dcf11c63f5d575a284a63bdf"
+        },
+        {
+          "entry": "2016-12-29-at-18-00.tar.xz",
+          "sha256": "ae3930ed2a3a03c66bb8c60be1bb07f7e36e4020327619d33fa9b6a1eceb676b"
+        },
+        {
+          "entry": "2016-12-30-at-00-00.tar.xz",
+          "sha256": "2446b89b485dc28863eaebafa201c02282280f51e831329603b0d4ab7d919aa7"
+        },
+        {
+          "entry": "2016-12-30-at-06-00.tar.xz",
+          "sha256": "6917799c858028407f6f04c5155c167c716dd4f04622b115c2603e197d498223"
+        },
+        {
+          "entry": "2016-12-30-at-12-00.tar.xz",
+          "sha256": "d7f23271d8fe1478c19b1c294178c515a8018df23350220aaeb5ca71f80d45b0"
+        },
+        {
+          "entry": "2016-12-30-at-18-00.tar.xz",
+          "sha256": "9262c567c67291c25f5ddb1eb619be39bfdcb29fc97bc8aa6a857e6d59af8ca0"
+        },
+        {
+          "entry": "2016-12-31-at-00-00.tar.xz",
+          "sha256": "6f1c45e827b41a54f379e6eff5fc489ca9f8b91f07fa690bf5186d0dffeb8a88"
+        },
+        {
+          "entry": "2016-12-31-at-06-00.tar.xz",
+          "sha256": "b8c4a6d08fbddf33ee1c6d64bece0f50047a5015dc4578ce3d283e39dbf547d8"
+        },
+        {
+          "entry": "2016-12-31-at-12-00.tar.xz",
+          "sha256": "ce3a2b7f6779e9ef5379b46eaff22b73911d92b389532d22c402d6d4b9b900a8"
+        },
+        {
+          "entry": "2016-12-31-at-18-00.tar.xz",
+          "sha256": "f32038ac2ee222af622bea6588dcf92261a5b58c9e543d7bceadd8a7d93954cb"
+        },
+        {
+          "entry": "2017-01-01-at-00-00.tar.xz",
+          "sha256": "be5f31ea3c7294537241c18fb1bcfcb131b92cd889db6e331ab5a3dd9fa9c4bd"
+        },
+        {
+          "entry": "2017-01-01-at-06-00.tar.xz",
+          "sha256": "88fd3730453b63b76b3da383c278cc48c946580dd3b8c1ce6f2cdc36166fef7b"
+        },
+        {
+          "entry": "2017-01-01-at-12-00.tar.xz",
+          "sha256": "f86ef94989d3e9e87a04b54d3e7db11d342e902bc14ab80472981fe767b9bf8e"
+        },
+        {
+          "entry": "2017-01-01-at-18-00.tar.xz",
+          "sha256": "f2a7d97193e419c26834681c86060e61545e1684f1b07b5bcc070ce919c9fe5e"
+        },
+        {
+          "entry": "2017-01-02-at-00-00.tar.xz",
+          "sha256": "236f1187ed6085fb3feb5268ce70f36de9c8efed6c064c824ed6f744dc34491e"
+        },
+        {
+          "entry": "2017-01-02-at-06-00.tar.xz",
+          "sha256": "993bed44f56576d9a917386d9c114fdfdcac64149d2d350b771fda73c86f20e8"
+        },
+        {
+          "entry": "2017-01-02-at-12-00.tar.xz",
+          "sha256": "22fd979af6fe8c72761b95f15e5503b60e9e85695a4de3cb307e5222f233a075"
+        },
+        {
+          "entry": "2017-01-02-at-18-00.tar.xz",
+          "sha256": "55b5635443d6f3d3d76c89ab963161d6d5864d9b81729c2bdaaa0ed3fcecbdc9"
+        },
+        {
+          "entry": "2017-01-03-at-00-00.tar.xz",
+          "sha256": "619fe27012f5a5ad6201928597e90d6d2d9e1cd6effc46b28b7056e5c590f184"
+        },
+        {
+          "entry": "2017-01-03-at-06-00.tar.xz",
+          "sha256": "12eb1221dd2b59d76562ff4ddf108ab080c61d6be753e6ceabb48068eff97ab4"
+        },
+        {
+          "entry": "2017-01-03-at-12-00.tar.xz",
+          "sha256": "8bf598cf71e36d3b9fcec89e71c52aa80c56d5c21eda6cc72fa2dbdcacc3c07a"
+        },
+        {
+          "entry": "2017-01-03-at-18-00.tar.xz",
+          "sha256": "c4c0b9cb6cd7ecf06c32cc0dae04b0d9a3afd901268104c9f722975b69541223"
+        },
+        {
+          "entry": "2017-01-04-at-00-00.tar.xz",
+          "sha256": "60fcf86454592256998bf2151c9f362edba5913b6a437204e591fc76a86005be"
+        },
+        {
+          "entry": "2017-01-04-at-06-00.tar.xz",
+          "sha256": "b126116c420a7d1df34dfc52cb30380a15e009344b7707ac3bf5d80d49377386"
+        },
+        {
+          "entry": "2017-01-04-at-12-00.tar.xz",
+          "sha256": "36461328c6fdfa631f3231c04939c8c17a95dd7e9b14f288b92e7d8c1a8f2b1d"
+        },
+        {
+          "entry": "2017-01-04-at-18-00.tar.xz",
+          "sha256": "06ffd2ff91d5f7d17a2b27ee60558f02ef03a91dfbfdb8fc2ff64ede2fe599bf"
+        },
+        {
+          "entry": "2017-01-05-at-00-00.tar.xz",
+          "sha256": "63b7c3590780500b7da3f17b2b5e51c8c08f25f3d40db3715ef856472a9aca07"
+        },
+        {
+          "entry": "2017-01-05-at-06-00.tar.xz",
+          "sha256": "046be33d91b87ce1ccca3e2946671cc8b9d0c5d326bad68949861dde9058eb05"
+        }
+      ],
+      "sample_reports": 46714,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    },
+    "warhol,andy": {
+      "collection_key": "warhol,andy",
+      "title": "Andy Warhol",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#warhol-andy",
+      "sample_duration": "2016-11-12-to-2017-03-25",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-11-12",
+          "sample_dates": [
+            "2016-11-12",
+            "2016-11-13"
+          ],
+          "sample_reports": 63,
+          "udownloaders_total": 23
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-11-19",
+          "sample_dates": [
+            "2016-11-20"
+          ],
+          "sample_reports": 65,
+          "udownloaders_total": 101
+        },
+        {
+          "number": "week-00005",
+          "week_start": "2016-12-10",
+          "sample_dates": [
+            "2016-12-10"
+          ],
+          "sample_reports": 62,
+          "udownloaders_total": 144
+        },
+        {
+          "number": "week-00020",
+          "week_start": "2017-03-25",
+          "sample_dates": [
+            "2017-03-25"
+          ],
+          "sample_reports": 594,
+          "udownloaders_total": 353
+        }
+      ],
+      "torrent_files": 126,
+      "distinct_infohashes": 117,
+      "catalog_sha256": "9362bfccda942a122d182ab81f1db2f2486e1f007b288481c5747d0966f30592",
+      "source_entries": [
+        {
+          "entry": "2016-11-12-at-08-00.tar.xz",
+          "sha256": "4fb7e35d2f9a100694de430ee23945b82c7778bf3306f9e0681176a2c0e1b2c3"
+        },
+        {
+          "entry": "2016-11-13-at-06-56.tar.xz",
+          "sha256": "6c90c55f9c785363ff272ddec581a63f3cd62c41ff8bd29912de2281effa7d36"
+        },
+        {
+          "entry": "2016-11-20-at-10-28.tar.xz",
+          "sha256": "0fce15dacb1547d76fa422f2d4221fbf4bd482991c60c278b9876285e8f40a6a"
+        },
+        {
+          "entry": "2016-12-10-at-16-20.tar.xz",
+          "sha256": "5740988e952502b7567def97f752d8c73020c62194d411ad48ea8e8c22b5e3c0"
+        },
+        {
+          "entry": "2017-03-25-at-16-00.tar.xz",
+          "sha256": "2aa7c5cac6ac94bfca6af0eb5176e2a310c5512a9f00f869318e0ead2d82000c"
+        }
+      ],
+      "sample_reports": 784,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    },
+    "yuri-on-ice": {
+      "collection_key": "yuri-on-ice",
+      "title": "Yuri!!! On Ice",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#yuri-on-ice",
+      "sample_duration": "2016-12-21-to-2017-01-10",
+      "collection_week": [
+        {
+          "number": "week-00001",
+          "week_start": "2016-12-21",
+          "sample_dates": [
+            "2016-12-21",
+            "2016-12-22",
+            "2016-12-23",
+            "2016-12-24",
+            "2016-12-25",
+            "2016-12-26",
+            "2016-12-27"
+          ],
+          "sample_reports": 2340,
+          "udownloaders_total": 26277
+        },
+        {
+          "number": "week-00002",
+          "week_start": "2016-12-28",
+          "sample_dates": [
+            "2016-12-28",
+            "2016-12-29",
+            "2016-12-30",
+            "2016-12-31",
+            "2017-01-01",
+            "2017-01-02",
+            "2017-01-03"
+          ],
+          "sample_reports": 2520,
+          "udownloaders_total": 38021
+        },
+        {
+          "number": "week-00003",
+          "week_start": "2017-01-04",
+          "sample_dates": [
+            "2017-01-04",
+            "2017-01-05",
+            "2017-01-06",
+            "2017-01-07",
+            "2017-01-08",
+            "2017-01-09",
+            "2017-01-10"
+          ],
+          "sample_reports": 2465,
+          "udownloaders_total": 55324
+        }
+      ],
+      "torrent_files": 18,
+      "distinct_infohashes": 18,
+      "catalog_sha256": "f8340bb4067b37664bd828dea2d67bf75c9ce72c2e9a7af3257560b9013b1324",
+      "source_entries": [
+        {
+          "entry": "2016-12-21.tar.xz",
+          "sha256": "33749e79d16545af30e776f03f0caa5b7f13b54f574808c719c317bc0b8e192e"
+        },
+        {
+          "entry": "2016-12-22.tar.xz",
+          "sha256": "7a97526a614c83e1f49ff52fc769dc49143cbc6f1cf4a93773b525c4e425c9bc"
+        },
+        {
+          "entry": "2016-12-23.tar.xz",
+          "sha256": "6f10ba62081537a422d48b925687786fae964d6fd2171464b17d7fe9e274369e"
+        },
+        {
+          "entry": "2016-12-24.tar.xz",
+          "sha256": "f1249db4d33835f283bc1d2fab5438ea85ac3775b261ebd29a9bc02e8c72da5b"
+        },
+        {
+          "entry": "2016-12-25.tar.xz",
+          "sha256": "97a6b9a8845978eaeb7a5e5e3217b462576a99e143502ea2ac775a5ad0ecb107"
+        },
+        {
+          "entry": "2016-12-26.tar.xz",
+          "sha256": "4ef02215ad5d210aa8bc04857d3680f1b7b1e4233cb97d203d11789d7081733b"
+        },
+        {
+          "entry": "2016-12-27.tar.xz",
+          "sha256": "6bbf964c08d4c08d52eb9d85ad8a67d01f95172b79a7324d99b959d0f67f0bff"
+        },
+        {
+          "entry": "2016-12-28.tar.xz",
+          "sha256": "a012bed5f201fd35d1f4ae10aa0a31cdabb3bb9d5772d1b3385a21b5a90c9132"
+        },
+        {
+          "entry": "2016-12-29.tar.xz",
+          "sha256": "885b011c86d8e3565ba2a3fc21bb4d5be0249f499208eaa25b9fbd86c1715e92"
+        },
+        {
+          "entry": "2016-12-30.tar.xz",
+          "sha256": "dd306275cd3578a87ea6c86f1e75f4eb2b2338c01cc1f2df498fd204b37e2c90"
+        },
+        {
+          "entry": "2016-12-31.tar.xz",
+          "sha256": "9db30d5981bde004108e36371e2fa0a290b6631c84fdbac51bae0b2759fa6dc5"
+        },
+        {
+          "entry": "2017-01-01.tar.xz",
+          "sha256": "d29fcc5906324bd71bd2e27696c541d72ef7bb21ce63d4cbd380bbeb0794d3dd"
+        },
+        {
+          "entry": "2017-01-02.tar.xz",
+          "sha256": "902f3f1dfca2765fd96f071a1f9516e844deb4537416d25b0c9a689969535052"
+        },
+        {
+          "entry": "2017-01-03.tar.xz",
+          "sha256": "b2c3edd2e8f1141eaafaebae0b48d10450fba29583257e757d21e8387a499766"
+        },
+        {
+          "entry": "2017-01-04.tar.xz",
+          "sha256": "550ff87bb71c18d0499841b7263e1799afc306c19b834a3fc9a2f542966a18c5"
+        },
+        {
+          "entry": "2017-01-05.tar.xz",
+          "sha256": "87e5e82dd7e5fafdad83b514f85d9a563c13a1a81a5b3b24cc3d7016f480f575"
+        },
+        {
+          "entry": "2017-01-06.tar.xz",
+          "sha256": "dc47f136df1b608cc139a3d04ca35a6af5923dfcfec5226f846a71cfed06d6be"
+        },
+        {
+          "entry": "2017-01-07.tar.xz",
+          "sha256": "5bfd7087ddbf80f20559f400027a25141584feda608a9063549b1edebfd93133"
+        },
+        {
+          "entry": "2017-01-08.tar.xz",
+          "sha256": "cdb81592e3b2a9c59c3571678714213fa4ae9c895ba6819dc77749d1c2522981"
+        },
+        {
+          "entry": "2017-01-09.tar.xz",
+          "sha256": "672c5c10e8238359b2f8c37098fd706360e7b6312ea1a8158f0f85babbd1e641"
+        },
+        {
+          "entry": "2017-01-10.tar.xz",
+          "sha256": "7e073273391d28209e0e9b127b1bed521ac2598b04daf7d83eca8a97968545bb"
+        }
+      ],
+      "sample_reports": 7325,
+      "reports_matched_by_alias": 0,
+      "out_of_collection_reports": 0
+    }
+  }
+}
