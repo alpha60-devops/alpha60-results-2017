@@ -1,0 +1,159 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2017,
+  "source_year": 2016,
+  "source_revision": "787bea64a1ee772b3c54952ccdaf9b5a3052c211",
+  "source_repository_year": 2017,
+  "input_sha256": "aa463b65850a9cdb6ec790830e137f2e506c4d50336362837dc6b58932db8ca7",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "game-of-thrones-610": {
+      "title": "Game of Thrones",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#game-of-thrones-610",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          5,
+          8,
+          22810
+        ],
+        [
+          6,
+          9,
+          26195
+        ],
+        [
+          9,
+          12,
+          37286
+        ]
+      ]
+    },
+    "linux-distros": {
+      "title": "Linux Distributions",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#linux-distros",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          12,
+          18,
+          22284
+        ],
+        [
+          28,
+          34,
+          33492
+        ],
+        [
+          42,
+          48,
+          76868
+        ],
+        [
+          44,
+          50,
+          76868
+        ],
+        [
+          50,
+          56,
+          98001
+        ]
+      ]
+    },
+    "narcos-02": {
+      "title": "Narcos",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#narcos-02",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          6,
+          9,
+          2933
+        ]
+      ]
+    },
+    "oa-01": {
+      "title": "The OA",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#oa-01",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          8,
+          10,
+          441377
+        ],
+        [
+          12,
+          14,
+          450889
+        ]
+      ]
+    },
+    "paik,nam-june": {
+      "title": "Nam June Paik",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#paik-nam-june",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          5,
+          12,
+          291
+        ],
+        [
+          13,
+          20,
+          336
+        ]
+      ]
+    },
+    "walking-dead-708": {
+      "title": "The Walking Dead",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#walking-dead-708",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          1,
+          4,
+          529907
+        ]
+      ]
+    },
+    "warhol,andy": {
+      "title": "Andy Warhol",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#warhol-andy",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          13,
+          20,
+          353
+        ]
+      ]
+    },
+    "yuri-on-ice": {
+      "title": "Yuri!!! On Ice",
+      "audit_url": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#yuri-on-ice",
+      "weekly_product": "resources/year-2017-2016-archive-weeks.json",
+      "weekly_blob": "c9104a342b52ef374d35a33d2c9486442017a390",
+      "weeks": [
+        [
+          1,
+          3,
+          55324
+        ]
+      ]
+    }
+  }
+}

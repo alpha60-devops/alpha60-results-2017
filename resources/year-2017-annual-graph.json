@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2017,
-  "source_revision": "153fbdbdb93935e6240a0bdfbc7b716933e72204",
-  "input_sha256": "ef22b7099d5255f77b342f022afba47ef81b7e1bfa5ca0b03fb1fce38217606a",
+  "source_revision": "787bea64a1ee772b3c54952ccdaf9b5a3052c211",
+  "input_sha256": "0c6d12e565ab0f63292ab05e301636d7bbce8abed233cc7d6f8ae323e5d6347c",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "50b9c8fd01ee0cd0bfd90a8b5010c7ce6a36eba2426728eb18e246e41df706da",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -44,7 +44,7 @@
       35000000
     ]
   },
-  "observations": 160,
+  "observations": 176,
   "coverage": {
     "americans-501": {
       "audit": "docs/itemized/americans-501-sample-cache-audit.html",
@@ -351,6 +351,79 @@
       "weeks": 3,
       "first_week": 49,
       "last_week": 51
+    },
+    "game-of-thrones-610": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#game-of-thrones-610",
+      "title": "Game of Thrones",
+      "weeks": 3,
+      "first_week": 5,
+      "last_week": 9
+    },
+    "linux-distros": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#linux-distros",
+      "title": "Linux Distributions",
+      "weeks": 5,
+      "first_week": 12,
+      "last_week": 50
+    },
+    "narcos-02": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#narcos-02",
+      "title": "Narcos",
+      "weeks": 1,
+      "first_week": 6,
+      "last_week": 6
+    },
+    "oa-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#oa-01",
+      "title": "The OA",
+      "weeks": 2,
+      "first_week": 8,
+      "last_week": 12
+    },
+    "paik,nam-june": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#paik-nam-june",
+      "title": "Nam June Paik",
+      "weeks": 2,
+      "first_week": 5,
+      "last_week": 13
+    },
+    "walking-dead-708": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#walking-dead-708",
+      "title": "The Walking Dead",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "warhol,andy": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#warhol-andy",
+      "title": "Andy Warhol",
+      "weeks": 1,
+      "first_week": 13,
+      "last_week": 13
+    },
+    "yuri-on-ice": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/2016-continuing-samples.html#yuri-on-ice",
+      "title": "Yuri!!! On Ice",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    }
+  },
+  "sources": {
+    "2017": {
+      "revision": "787bea64a1ee772b3c54952ccdaf9b5a3052c211",
+      "input_sha256": "ef22b7099d5255f77b342f022afba47ef81b7e1bfa5ca0b03fb1fce38217606a",
+      "series": 43,
+      "observations": 160
+    },
+    "2016": {
+      "revision": "787bea64a1ee772b3c54952ccdaf9b5a3052c211",
+      "input_sha256": "aa463b65850a9cdb6ec790830e137f2e506c4d50336362837dc6b58932db8ca7",
+      "snapshot": "resources/year-2017-annual-graph-from-2016.json",
+      "snapshot_sha256": "f318a2cae55558ad7fc1bc2df44b9b42fa3c7ba18b7e5f9bb673531245b59d32",
+      "series": 8,
+      "observations": 16,
+      "repository_year": 2017
     }
   }
 }

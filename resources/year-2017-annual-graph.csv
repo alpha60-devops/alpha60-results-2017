@@ -1,161 +1,177 @@
-collection_key,media_object,week_of_year,sample_week,downloaders
-americans-501,The Americans (americans-501),10,1,94318
-americans-513,The Americans (americans-513),22,1,112838
-americans-513,The Americans (americans-513),23,2,153872
-americans-513,The Americans (americans-513),24,3,181159
-americans-513,The Americans (americans-513),25,4,185284
-blade-runner-2049,Blade Runner 2049,52,1,1034188
-el-chapo-02,El Chapo,51,1,680690
-el-chapo-02,El Chapo,52,2,705788
-expanse-201,The Expanse (expanse-201),5,1,88107
-expanse-201,The Expanse (expanse-201),6,2,145563
-expanse-201,The Expanse (expanse-201),7,3,175227
-expanse-203,The Expanse (expanse-203),6,1,146016
-expanse-203,The Expanse (expanse-203),7,2,208106
-expanse-203,The Expanse (expanse-203),8,3,218303
-expanse-204,The Expanse (expanse-204),7,1,134036
-expanse-210,The Expanse (expanse-210),13,1,173641
-expanse-210,The Expanse (expanse-210),14,2,232028
-expanse-210,The Expanse (expanse-210),15,3,270208
-expanse-210,The Expanse (expanse-210),16,4,274110
-expanse-213,The Expanse (expanse-213),16,1,166716
-expanse-213,The Expanse (expanse-213),17,2,218101
-expanse-213,The Expanse (expanse-213),18,3,258563
-expanse-213,The Expanse (expanse-213),19,4,264718
-feud-101,Feud (feud-101),10,1,35225
-feud-102,Feud (feud-102),11,1,19924
-feud-102,Feud (feud-102),12,2,29390
-feud-102,Feud (feud-102),13,3,37442
-feud-108,Feud (feud-108),17,1,33153
-feud-108,Feud (feud-108),18,2,42776
-feud-108,Feud (feud-108),19,3,45325
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),29,1,1951124
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),30,2,3356793
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),31,3,4238494
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),32,4,4942697
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),33,5,5016595
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),34,6,5219033
-game-of-thrones-701,Game of Thrones (game-of-thrones-701),35,7,5390625
-game-of-thrones-702,Game of Thrones (game-of-thrones-702),30,1,2911846
-game-of-thrones-702,Game of Thrones (game-of-thrones-702),31,2,4284224
-game-of-thrones-702,Game of Thrones (game-of-thrones-702),32,3,5197005
-game-of-thrones-702,Game of Thrones (game-of-thrones-702),33,4,5287897
-game-of-thrones-702,Game of Thrones (game-of-thrones-702),34,5,5511570
-game-of-thrones-703,Game of Thrones (game-of-thrones-703),31,1,2959064
-game-of-thrones-703,Game of Thrones (game-of-thrones-703),32,2,4243292
-game-of-thrones-703,Game of Thrones (game-of-thrones-703),33,3,4351061
-game-of-thrones-703,Game of Thrones (game-of-thrones-703),34,4,4597622
-game-of-thrones-703,Game of Thrones (game-of-thrones-703),35,5,4659517
-game-of-thrones-705,Game of Thrones (game-of-thrones-705),33,1,4769210
-game-of-thrones-705,Game of Thrones (game-of-thrones-705),34,2,6301173
-game-of-thrones-705,Game of Thrones (game-of-thrones-705),35,3,7367563
-game-of-thrones-705,Game of Thrones (game-of-thrones-705),36,4,7457880
-game-of-thrones-706,Game of Thrones (game-of-thrones-706),34,1,5080591
-game-of-thrones-706,Game of Thrones (game-of-thrones-706),35,2,6851755
-game-of-thrones-706,Game of Thrones (game-of-thrones-706),36,3,7793676
-game-of-thrones-706,Game of Thrones (game-of-thrones-706),37,4,8394472
-game-of-thrones-706,Game of Thrones (game-of-thrones-706),38,5,8869583
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),35,1,13804265
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),36,2,17701048
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),37,3,20327357
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),38,4,22384192
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),39,5,24142257
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),40,6,25659054
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),41,7,27002055
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),42,8,28159490
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),43,9,29269790
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),44,10,30311604
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),45,11,31253174
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),46,12,32128616
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),47,13,33017243
-game-of-thrones-707,Game of Thrones (game-of-thrones-707),48,14,33636219
-good-fight-101,The Good Fight (good-fight-101),8,1,141182
-good-fight-101,The Good Fight (good-fight-101),9,2,202862
-good-fight-101,The Good Fight (good-fight-101),10,3,239192
-good-fight-105,The Good Fight (good-fight-105),11,1,67027
-good-fight-105,The Good Fight (good-fight-105),12,2,90390
-good-fight-105,The Good Fight (good-fight-105),13,3,92019
-good-fight-108,The Good Fight (good-fight-108),14,1,80810
-good-fight-110,The Good Fight (good-fight-110),16,1,78602
-good-fight-110,The Good Fight (good-fight-110),17,2,106500
-good-fight-110,The Good Fight (good-fight-110),18,3,119563
-handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),17,1,223935
-handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),18,2,377449
-handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),19,3,475808
-handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),20,4,488638
-handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),19,1,73068
-handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),20,2,115205
-handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),21,3,148437
-house-of-cards-05,House of Cards,22,1,1697056
-house-of-cards-05,House of Cards,23,2,2226412
-house-of-cards-05,House of Cards,34,13,2279586
-i-love-dick,I Love Dick,20,1,35522
-i-love-dick,I Love Dick,21,2,54255
-i-love-dick,I Love Dick,22,3,67741
-i-love-dick,I Love Dick,23,4,68305
-into-the-badlands-203,Into The Badlands,14,1,156255
-into-the-badlands-203,Into The Badlands,15,2,213680
-into-the-badlands-203,Into The Badlands,16,3,254300
-narcos-03,Narcos,35,1,3453602
-narcos-03,Narcos,36,2,4707278
-narcos-03,Narcos,37,3,5370719
-narcos-03,Narcos,38,4,6018144
-narcos-03,Narcos,39,5,6288945
-screeners,Screeners 2017-2018,51,1,30334
-screeners,Screeners 2017-2018,52,2,784987
-sense8-02.1,Sense8,18,1,760825
-sense8-02.1,Sense8,19,2,1049201
-sense8-02.1,Sense8,20,3,1270930
-sense8-02.1,Sense8,21,4,1451701
-sense8-02.1,Sense8,22,5,1590616
-sense8-02.1,Sense8,34,17,1618415
-star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),39,1,2241066
-star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),40,2,2984205
-star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),41,3,3468058
-star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),42,4,3786185
-star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),41,1,817767
-star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),42,2,1066380
-star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),43,3,1201429
-star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),46,1,847427
-star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),47,2,1082660
-star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),48,3,2212903
-star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),49,4,3713465
-star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),50,5,3841564
-star-wars-last-jedi,Star Wars The Last Jedi,52,1,247112
-stranger-things-02,Stranger Things,43,1,11200022
-stranger-things-02,Stranger Things,44,2,15810684
-stranger-things-02,Stranger Things,45,3,19235075
-stranger-things-02,Stranger Things,46,4,22220211
-stranger-things-02,Stranger Things,47,5,24219582
-stranger-things-02,Stranger Things,48,6,27520836
-stranger-things-02,Stranger Things,49,7,30147105
-stranger-things-02,Stranger Things,50,8,31584602
-stranger-things-02,Stranger Things,51,9,32797224
-stranger-things-02,Stranger Things,52,10,33204467
-twin-peaks-310,Twin Peaks (twin-peaks-310),29,1,103671
-twin-peaks-310,Twin Peaks (twin-peaks-310),30,2,145238
-twin-peaks-310,Twin Peaks (twin-peaks-310),31,3,148916
-twin-peaks-317,Twin Peaks (twin-peaks-317),36,1,343993
-twin-peaks-317,Twin Peaks (twin-peaks-317),37,2,423767
-twin-peaks-317,Twin Peaks (twin-peaks-317),38,3,438983
-walking-dead-709,The Walking Dead (walking-dead-709),7,1,807663
-walking-dead-709,The Walking Dead (walking-dead-709),8,2,1100921
-walking-dead-709,The Walking Dead (walking-dead-709),9,3,1284195
-walking-dead-709,The Walking Dead (walking-dead-709),10,4,1424383
-walking-dead-709,The Walking Dead (walking-dead-709),11,5,1440531
-walking-dead-710,The Walking Dead (walking-dead-710),8,1,770858
-walking-dead-710,The Walking Dead (walking-dead-710),9,2,1115249
-walking-dead-710,The Walking Dead (walking-dead-710),10,3,1168029
-walking-dead-713,The Walking Dead (walking-dead-713),11,1,717560
-walking-dead-713,The Walking Dead (walking-dead-713),12,2,980636
-walking-dead-713,The Walking Dead (walking-dead-713),13,3,983300
-walking-dead-716,The Walking Dead (walking-dead-716),14,1,752651
-walking-dead-716,The Walking Dead (walking-dead-716),15,2,989538
-walking-dead-716,The Walking Dead (walking-dead-716),16,3,1134339
-walking-dead-716,The Walking Dead (walking-dead-716),17,4,1151995
-walking-dead-801,The Walking Dead (walking-dead-801),43,1,2064486
-walking-dead-801,The Walking Dead (walking-dead-801),44,2,2665681
-walking-dead-801,The Walking Dead (walking-dead-801),45,3,2825102
-walking-dead-807,The Walking Dead (walking-dead-807),49,1,3002249
-walking-dead-807,The Walking Dead (walking-dead-807),50,2,4295059
-walking-dead-807,The Walking Dead (walking-dead-807),51,3,4381747
+collection_key,media_object,week_of_year,sample_week,downloaders,source_year
+americans-501,The Americans (americans-501),10,1,94318,2017
+americans-513,The Americans (americans-513),22,1,112838,2017
+americans-513,The Americans (americans-513),23,2,153872,2017
+americans-513,The Americans (americans-513),24,3,181159,2017
+americans-513,The Americans (americans-513),25,4,185284,2017
+blade-runner-2049,Blade Runner 2049,52,1,1034188,2017
+el-chapo-02,El Chapo,51,1,680690,2017
+el-chapo-02,El Chapo,52,2,705788,2017
+expanse-201,The Expanse (expanse-201),5,1,88107,2017
+expanse-201,The Expanse (expanse-201),6,2,145563,2017
+expanse-201,The Expanse (expanse-201),7,3,175227,2017
+expanse-203,The Expanse (expanse-203),6,1,146016,2017
+expanse-203,The Expanse (expanse-203),7,2,208106,2017
+expanse-203,The Expanse (expanse-203),8,3,218303,2017
+expanse-204,The Expanse (expanse-204),7,1,134036,2017
+expanse-210,The Expanse (expanse-210),13,1,173641,2017
+expanse-210,The Expanse (expanse-210),14,2,232028,2017
+expanse-210,The Expanse (expanse-210),15,3,270208,2017
+expanse-210,The Expanse (expanse-210),16,4,274110,2017
+expanse-213,The Expanse (expanse-213),16,1,166716,2017
+expanse-213,The Expanse (expanse-213),17,2,218101,2017
+expanse-213,The Expanse (expanse-213),18,3,258563,2017
+expanse-213,The Expanse (expanse-213),19,4,264718,2017
+feud-101,Feud (feud-101),10,1,35225,2017
+feud-102,Feud (feud-102),11,1,19924,2017
+feud-102,Feud (feud-102),12,2,29390,2017
+feud-102,Feud (feud-102),13,3,37442,2017
+feud-108,Feud (feud-108),17,1,33153,2017
+feud-108,Feud (feud-108),18,2,42776,2017
+feud-108,Feud (feud-108),19,3,45325,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),29,1,1951124,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),30,2,3356793,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),31,3,4238494,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),32,4,4942697,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),33,5,5016595,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),34,6,5219033,2017
+game-of-thrones-701,Game of Thrones (game-of-thrones-701),35,7,5390625,2017
+game-of-thrones-702,Game of Thrones (game-of-thrones-702),30,1,2911846,2017
+game-of-thrones-702,Game of Thrones (game-of-thrones-702),31,2,4284224,2017
+game-of-thrones-702,Game of Thrones (game-of-thrones-702),32,3,5197005,2017
+game-of-thrones-702,Game of Thrones (game-of-thrones-702),33,4,5287897,2017
+game-of-thrones-702,Game of Thrones (game-of-thrones-702),34,5,5511570,2017
+game-of-thrones-703,Game of Thrones (game-of-thrones-703),31,1,2959064,2017
+game-of-thrones-703,Game of Thrones (game-of-thrones-703),32,2,4243292,2017
+game-of-thrones-703,Game of Thrones (game-of-thrones-703),33,3,4351061,2017
+game-of-thrones-703,Game of Thrones (game-of-thrones-703),34,4,4597622,2017
+game-of-thrones-703,Game of Thrones (game-of-thrones-703),35,5,4659517,2017
+game-of-thrones-705,Game of Thrones (game-of-thrones-705),33,1,4769210,2017
+game-of-thrones-705,Game of Thrones (game-of-thrones-705),34,2,6301173,2017
+game-of-thrones-705,Game of Thrones (game-of-thrones-705),35,3,7367563,2017
+game-of-thrones-705,Game of Thrones (game-of-thrones-705),36,4,7457880,2017
+game-of-thrones-706,Game of Thrones (game-of-thrones-706),34,1,5080591,2017
+game-of-thrones-706,Game of Thrones (game-of-thrones-706),35,2,6851755,2017
+game-of-thrones-706,Game of Thrones (game-of-thrones-706),36,3,7793676,2017
+game-of-thrones-706,Game of Thrones (game-of-thrones-706),37,4,8394472,2017
+game-of-thrones-706,Game of Thrones (game-of-thrones-706),38,5,8869583,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),35,1,13804265,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),36,2,17701048,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),37,3,20327357,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),38,4,22384192,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),39,5,24142257,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),40,6,25659054,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),41,7,27002055,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),42,8,28159490,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),43,9,29269790,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),44,10,30311604,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),45,11,31253174,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),46,12,32128616,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),47,13,33017243,2017
+game-of-thrones-707,Game of Thrones (game-of-thrones-707),48,14,33636219,2017
+good-fight-101,The Good Fight (good-fight-101),8,1,141182,2017
+good-fight-101,The Good Fight (good-fight-101),9,2,202862,2017
+good-fight-101,The Good Fight (good-fight-101),10,3,239192,2017
+good-fight-105,The Good Fight (good-fight-105),11,1,67027,2017
+good-fight-105,The Good Fight (good-fight-105),12,2,90390,2017
+good-fight-105,The Good Fight (good-fight-105),13,3,92019,2017
+good-fight-108,The Good Fight (good-fight-108),14,1,80810,2017
+good-fight-110,The Good Fight (good-fight-110),16,1,78602,2017
+good-fight-110,The Good Fight (good-fight-110),17,2,106500,2017
+good-fight-110,The Good Fight (good-fight-110),18,3,119563,2017
+handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),17,1,223935,2017
+handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),18,2,377449,2017
+handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),19,3,475808,2017
+handmaids-tale-101,The Handmaid's Tale (handmaids-tale-101),20,4,488638,2017
+handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),19,1,73068,2017
+handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),20,2,115205,2017
+handmaids-tale-105,The Handmaid's Tale (handmaids-tale-105),21,3,148437,2017
+house-of-cards-05,House of Cards,22,1,1697056,2017
+house-of-cards-05,House of Cards,23,2,2226412,2017
+house-of-cards-05,House of Cards,34,13,2279586,2017
+i-love-dick,I Love Dick,20,1,35522,2017
+i-love-dick,I Love Dick,21,2,54255,2017
+i-love-dick,I Love Dick,22,3,67741,2017
+i-love-dick,I Love Dick,23,4,68305,2017
+into-the-badlands-203,Into The Badlands,14,1,156255,2017
+into-the-badlands-203,Into The Badlands,15,2,213680,2017
+into-the-badlands-203,Into The Badlands,16,3,254300,2017
+narcos-03,Narcos,35,1,3453602,2017
+narcos-03,Narcos,36,2,4707278,2017
+narcos-03,Narcos,37,3,5370719,2017
+narcos-03,Narcos,38,4,6018144,2017
+narcos-03,Narcos,39,5,6288945,2017
+screeners,Screeners 2017-2018,51,1,30334,2017
+screeners,Screeners 2017-2018,52,2,784987,2017
+sense8-02.1,Sense8,18,1,760825,2017
+sense8-02.1,Sense8,19,2,1049201,2017
+sense8-02.1,Sense8,20,3,1270930,2017
+sense8-02.1,Sense8,21,4,1451701,2017
+sense8-02.1,Sense8,22,5,1590616,2017
+sense8-02.1,Sense8,34,17,1618415,2017
+star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),39,1,2241066,2017
+star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),40,2,2984205,2017
+star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),41,3,3468058,2017
+star-trek-discovery-101,Star Trek Discovery (star-trek-discovery-101),42,4,3786185,2017
+star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),41,1,817767,2017
+star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),42,2,1066380,2017
+star-trek-discovery-104,Star Trek Discovery (star-trek-discovery-104),43,3,1201429,2017
+star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),46,1,847427,2017
+star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),47,2,1082660,2017
+star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),48,3,2212903,2017
+star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),49,4,3713465,2017
+star-trek-discovery-109,Star Trek Discovery (star-trek-discovery-109),50,5,3841564,2017
+star-wars-last-jedi,Star Wars The Last Jedi,52,1,247112,2017
+stranger-things-02,Stranger Things,43,1,11200022,2017
+stranger-things-02,Stranger Things,44,2,15810684,2017
+stranger-things-02,Stranger Things,45,3,19235075,2017
+stranger-things-02,Stranger Things,46,4,22220211,2017
+stranger-things-02,Stranger Things,47,5,24219582,2017
+stranger-things-02,Stranger Things,48,6,27520836,2017
+stranger-things-02,Stranger Things,49,7,30147105,2017
+stranger-things-02,Stranger Things,50,8,31584602,2017
+stranger-things-02,Stranger Things,51,9,32797224,2017
+stranger-things-02,Stranger Things,52,10,33204467,2017
+twin-peaks-310,Twin Peaks (twin-peaks-310),29,1,103671,2017
+twin-peaks-310,Twin Peaks (twin-peaks-310),30,2,145238,2017
+twin-peaks-310,Twin Peaks (twin-peaks-310),31,3,148916,2017
+twin-peaks-317,Twin Peaks (twin-peaks-317),36,1,343993,2017
+twin-peaks-317,Twin Peaks (twin-peaks-317),37,2,423767,2017
+twin-peaks-317,Twin Peaks (twin-peaks-317),38,3,438983,2017
+walking-dead-709,The Walking Dead (walking-dead-709),7,1,807663,2017
+walking-dead-709,The Walking Dead (walking-dead-709),8,2,1100921,2017
+walking-dead-709,The Walking Dead (walking-dead-709),9,3,1284195,2017
+walking-dead-709,The Walking Dead (walking-dead-709),10,4,1424383,2017
+walking-dead-709,The Walking Dead (walking-dead-709),11,5,1440531,2017
+walking-dead-710,The Walking Dead (walking-dead-710),8,1,770858,2017
+walking-dead-710,The Walking Dead (walking-dead-710),9,2,1115249,2017
+walking-dead-710,The Walking Dead (walking-dead-710),10,3,1168029,2017
+walking-dead-713,The Walking Dead (walking-dead-713),11,1,717560,2017
+walking-dead-713,The Walking Dead (walking-dead-713),12,2,980636,2017
+walking-dead-713,The Walking Dead (walking-dead-713),13,3,983300,2017
+walking-dead-716,The Walking Dead (walking-dead-716),14,1,752651,2017
+walking-dead-716,The Walking Dead (walking-dead-716),15,2,989538,2017
+walking-dead-716,The Walking Dead (walking-dead-716),16,3,1134339,2017
+walking-dead-716,The Walking Dead (walking-dead-716),17,4,1151995,2017
+walking-dead-801,The Walking Dead (walking-dead-801),43,1,2064486,2017
+walking-dead-801,The Walking Dead (walking-dead-801),44,2,2665681,2017
+walking-dead-801,The Walking Dead (walking-dead-801),45,3,2825102,2017
+walking-dead-807,The Walking Dead (walking-dead-807),49,1,3002249,2017
+walking-dead-807,The Walking Dead (walking-dead-807),50,2,4295059,2017
+walking-dead-807,The Walking Dead (walking-dead-807),51,3,4381747,2017
+game-of-thrones-610,Game of Thrones,5,8,22810,2016
+game-of-thrones-610,Game of Thrones,6,9,26195,2016
+game-of-thrones-610,Game of Thrones,9,12,37286,2016
+linux-distros,Linux Distributions,12,18,22284,2016
+linux-distros,Linux Distributions,28,34,33492,2016
+linux-distros,Linux Distributions,42,48,76868,2016
+linux-distros,Linux Distributions,44,50,76868,2016
+linux-distros,Linux Distributions,50,56,98001,2016
+narcos-02,Narcos,6,9,2933,2016
+oa-01,The OA,8,10,441377,2016
+oa-01,The OA,12,14,450889,2016
+"paik,nam-june",Nam June Paik,5,12,291,2016
+"paik,nam-june",Nam June Paik,13,20,336,2016
+walking-dead-708,The Walking Dead,1,4,529907,2016
+"warhol,andy",Andy Warhol,13,20,353,2016
+yuri-on-ice,Yuri!!! On Ice,1,3,55324,2016
